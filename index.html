@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#10131b">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <title>My Web Apps</title>
+  <style>
+    :root {
+      color-scheme: dark;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: #10131b;
+      color: #f4f5f8;
+    }
+    * { box-sizing: border-box; }
+    body {
+      min-height: 100vh;
+      min-height: 100dvh;
+      margin: 0;
+      padding: max(32px, env(safe-area-inset-top)) 22px max(28px, env(safe-area-inset-bottom));
+      background:
+        radial-gradient(ellipse at 50% -15%, rgba(86, 103, 151, .22), transparent 55%),
+        #10131b;
+    }
+    main { width: 100%; max-width: 520px; margin: 0 auto; }
+    header { margin: 18px 2px 30px; }
+    .eyebrow {
+      margin: 0 0 9px;
+      color: #929bad;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: .18em;
+      text-transform: uppercase;
+    }
+    h1 { margin: 0; font-size: clamp(29px, 8vw, 38px); letter-spacing: -.045em; }
+    .subtitle { margin: 8px 0 0; color: #929bad; font-size: 14px; }
+    .apps {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+    }
+    .app {
+      display: flex;
+      min-width: 0;
+      min-height: 166px;
+      flex-direction: column;
+      justify-content: space-between;
+      padding: 17px;
+      border: 1px solid rgba(255,255,255,.08);
+      border-radius: 22px;
+      background: linear-gradient(145deg, rgba(255,255,255,.075), rgba(255,255,255,.025));
+      color: inherit;
+      text-decoration: none;
+      box-shadow: 0 8px 24px rgba(0,0,0,.16);
+      -webkit-tap-highlight-color: transparent;
+      transition: transform .16s ease, border-color .16s ease, background .16s ease;
+    }
+    a.app:active { transform: scale(.97); }
+    a.app:focus-visible { outline: 2px solid #aabaff; outline-offset: 3px; }
+    .app-mark {
+      display: grid;
+      width: 54px;
+      height: 54px;
+      place-items: center;
+      border-radius: 17px;
+      font-size: 20px;
+      font-weight: 750;
+      letter-spacing: -.06em;
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 5px 14px rgba(0,0,0,.18);
+    }
+    .radiance .app-mark { color: #fff4d6; background: linear-gradient(145deg, #d69b47, #87532d); }
+    .archmage .app-mark { color: #f1eaff; background: linear-gradient(145deg, #8766c8, #42316f); }
+    .dnd .app-mark { color: #ffe9e6; background: linear-gradient(145deg, #bd6258, #733b45); }
+    .mage .app-mark { color: #e0efff; background: linear-gradient(145deg, #5487a8, #31516e); }
+    .app-name { margin: 18px 0 0; font-size: 16px; font-weight: 650; line-height: 1.25; }
+    .app-hint { margin: 5px 0 0; color: #929bad; font-size: 12px; }
+    .coming-soon { opacity: .62; }
+    .coming-soon .app-hint { color: #aab4c5; }
+    footer { margin: 28px 2px 0; color: #687386; font-size: 11px; text-align: center; }
+    @media (min-width: 600px) {
+      body { display: grid; place-items: center; }
+      .app { min-height: 190px; padding: 20px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after { transition-duration: .01ms !important; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <p class="eyebrow">Your personal dashboard</p>
+      <h1>My Web Apps</h1>
+      <p class="subtitle">A home for all your apps.</p>
+    </header>
+
+    <section class="apps" aria-label="Applications">
+      <a class="app radiance" href="https://hepburn4d.github.io/radiance/#/guide" target="_blank" rel="noopener noreferrer">
+        <span class="app-mark" aria-hidden="true">R</span>
+        <span>
+          <span class="app-name">Radiance</span>
+          <span class="app-hint">Open app ↗</span>
+        </span>
+      </a>
+
+      <a class="app archmage" href="https://archmages-gate.vercel.app/" target="_blank" rel="noopener noreferrer">
+        <span class="app-mark" aria-hidden="true">AG</span>
+        <span>
+          <span class="app-name">Archmage’s Gate</span>
+          <span class="app-hint">Open app ↗</span>
+        </span>
+      </a>
+
+      <a class="app dnd" href="https://hepburn4d.github.io/Monster-App/?utm_source=chatgpt.com" target="_blank" rel="noopener noreferrer">
+        <span class="app-mark" aria-hidden="true">D&D</span>
+        <span>
+          <span class="app-name">D&D 5.5e Toolkit</span>
+          <span class="app-hint">Open app ↗</span>
+        </span>
+      </a>
+
+      <div class="app mage coming-soon" aria-label="Mage Knight Companion, coming soon">
+        <span class="app-mark" aria-hidden="true">MK</span>
+        <span>
+          <span class="app-name">Mage Knight Companion</span>
+          <span class="app-hint">Coming soon</span>
+        </span>
+      </div>
+    </section>
+
+    <footer>Made for your home screen</footer>
+  </main>
+</body>
+</html>
