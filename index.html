@@ -79,7 +79,23 @@
     .app-hint { margin: 5px 0 0; color: #929bad; font-size: 12px; }
     .coming-soon { opacity: .62; }
     .coming-soon .app-hint { color: #aab4c5; }
-    footer { margin: 28px 2px 0; color: #687386; font-size: 11px; text-align: center; }
+    footer {
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      gap: 9px;
+      margin: 28px 2px 0;
+      color: #687386;
+      font-size: 11px;
+      text-align: center;
+    }
+    .build-version {
+      color: #8792a6;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: .12em;
+      opacity: .9;
+    }
     @media (min-width: 600px) {
       body { display: grid; place-items: center; }
       .app { min-height: 190px; padding: 20px; }
@@ -131,7 +147,10 @@
       </div>
     </section>
 
-    <footer>Made for your home screen</footer>
+    <footer>
+      <span>Made for your home screen</span>
+      <span class="build-version">BUILD 1.0.1</span>
+    </footer>
   </main>
 </body>
 </html>
