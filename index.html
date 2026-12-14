@@ -80,7 +80,7 @@
     .radiance .app-mark { background: url("assets/icons/radiance.svg") center / contain no-repeat; mix-blend-mode: screen; }
     .archmage .app-mark { background: url("assets/icons/archmages-gate.svg") center / contain no-repeat; mix-blend-mode: screen; }
     .dnd .app-mark { color: transparent; font-size: 0; border-radius: 0; box-shadow: none; background: url("assets/icons/dnd-5-5e.jpg") center / contain no-repeat; mix-blend-mode: screen; }
-    .mage .app-mark { color: transparent; font-size: 0; background: url("assets/icons/mage-knight.jpg") center / cover no-repeat; border-radius: 28px; box-shadow: 0 7px 18px rgba(0,0,0,.24); }
+    .mage .app-mark { display: block; object-fit: cover; border-radius: 28px; box-shadow: 0 7px 18px rgba(0,0,0,.24); }
     .app-name {
       display: block;
       width: 100%;
@@ -133,12 +133,12 @@
       </a>
 
       <div class="app mage coming-soon" aria-label="Mage Knight Companion">
-        <span class="app-mark" aria-hidden="true">MK</span>
+        <img class="app-mark" src="assets/icons/mage-knight.jpg" alt="Mage Knight Companion icon" width="124" height="124">
         <span class="app-name">Mage Knight Companion</span>
       </div>
     </section>
   </main>
 
-  <footer>BUILD 1.1.3</footer>
+  <footer>BUILD 1.1.4</footer>
 </body>
 </html>
