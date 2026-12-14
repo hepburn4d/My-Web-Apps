@@ -82,6 +82,7 @@
     .archmage .app-mark { background: url("assets/icons/archmages-gate.svg") center / contain no-repeat; mix-blend-mode: screen; }
     .dnd .app-mark { color: transparent; font-size: 0; border-radius: 0; box-shadow: none; background: url("assets/icons/dnd-5-5e.jpg") center / contain no-repeat; mix-blend-mode: screen; }
     .mage .app-mark { display: block; object-fit: cover; border-radius: 28px; box-shadow: 0 7px 18px rgba(0,0,0,.24); }
+    .heart .app-mark { display: block; object-fit: contain; border-radius: 0; box-shadow: none; }
     .app-name {
       display: block;
       width: 100%;
@@ -90,6 +91,11 @@
       font-weight: 550;
       line-height: 1.25;
       overflow-wrap: anywhere;
+    }
+    .app:last-child:nth-child(odd) {
+      grid-column: 1 / -1;
+      width: 50%;
+      justify-self: center;
     }
     a.app:active .app-mark { transform: scale(.92); filter: brightness(1.12); }
     a.app:focus-visible { outline: 2px solid #aabaff; outline-offset: 5px; border-radius: 8px; }
@@ -136,9 +142,14 @@
         <img class="app-mark" src="assets/icons/mage-knight.jpg" alt="Mage Knight Companion icon" width="124" height="124">
         <span class="app-name">Mage Knight Companion</span>
       </a>
+
+      <a class="app heart" href="https://hepburn4d.github.io/Our-first-game/">
+        <img class="app-mark" src="assets/icons/our-first-game.svg" alt="Pink pixel heart" width="124" height="124">
+        <span class="app-name">Our First Game</span>
+      </a>
     </section>
   </main>
 
-  <footer>BUILD 1.1.6</footer>
+  <footer>BUILD 1.1.7</footer>
 </body>
 </html>
