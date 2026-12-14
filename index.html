@@ -58,31 +58,22 @@
       -webkit-tap-highlight-color: transparent;
     }
     .app-mark {
-      display: grid;
+      display: block;
       width: min(34vw, 124px);
       height: min(34vw, 124px);
       min-width: 100px;
       min-height: 100px;
-      place-items: center;
-      border-radius: 28px;
-      font-size: clamp(24px, 8vw, 34px);
-      font-weight: 750;
-      letter-spacing: -.06em;
-      box-shadow: inset 0 1px 0 rgba(255,255,255,.2), 0 7px 18px rgba(0,0,0,.24);
-      transition: transform .16s ease, filter .16s ease;
-    }
-    .radiance .app-mark, .archmage .app-mark {
-      color: transparent;
-      font-size: 0;
+      object-fit: contain;
       border-radius: 0;
       box-shadow: none;
-      background-color: transparent;
+      transition: transform .16s ease, filter .16s ease;
     }
-    .radiance .app-mark { background: url("assets/icons/radiance.svg") center / contain no-repeat; mix-blend-mode: screen; }
-    .archmage .app-mark { background: url("assets/icons/archmages-gate.svg") center / contain no-repeat; mix-blend-mode: screen; }
-    .dnd .app-mark { color: transparent; font-size: 0; border-radius: 0; box-shadow: none; background: url("assets/icons/dnd-5-5e.jpg") center / contain no-repeat; mix-blend-mode: screen; }
-    .mage .app-mark, .blade .app-mark { display: block; object-fit: cover; border-radius: 28px; box-shadow: 0 7px 18px rgba(0,0,0,.24); }
-    .heart .app-mark { display: block; object-fit: contain; border-radius: 0; box-shadow: none; }
+    .radiance .app-mark, .archmage .app-mark, .dnd .app-mark { mix-blend-mode: screen; }
+    .mage .app-mark, .blade .app-mark {
+      object-fit: cover;
+      border-radius: 28px;
+      box-shadow: 0 7px 18px rgba(0,0,0,.24);
+    }
     .app-name {
       display: block;
       width: 100%;
@@ -119,17 +110,17 @@
   <main>
     <section class="apps" aria-label="Applications">
       <a class="app radiance" href="https://hepburn4d.github.io/radiance/">
-        <span class="app-mark" aria-hidden="true">R</span>
+        <img class="app-mark" src="assets/icons/radiance.svg" alt="Radiance Player Assistant icon" width="124" height="124">
         <span class="app-name">Radiance Player Assistant</span>
       </a>
 
       <a class="app archmage" href="https://hepburn4d.github.io/archmages-gate/">
-        <span class="app-mark" aria-hidden="true">AG</span>
+        <img class="app-mark" src="assets/icons/archmages-gate.svg" alt="Archmage’s Gate Dashboard icon" width="124" height="124">
         <span class="app-name">Archmage’s Gate Dashboard</span>
       </a>
 
       <a class="app dnd" href="https://hepburn4d.github.io/Monster-App/">
-        <span class="app-mark" aria-hidden="true">D&D</span>
+        <img class="app-mark" src="assets/icons/dnd-5-5e.jpg" alt="D&D 5.5e Toolkit icon" width="124" height="124">
         <span class="app-name">D&D 5.5e Toolkit</span>
       </a>
 
