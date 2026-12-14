@@ -1,9 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" shape-rendering="crispEdges">
-  <path fill="#4a0739" d="M5 2h9v2h4V2h9v2h2v8h2v9h-2v4h-4v4h-5v2h-8v-2H7v-4H3v-4H1v-9h2V4h2z"/>
-  <path fill="#d90b80" d="M6 3h7v2h5V3h8v2h2v7h2v8h-2v4h-4v4h-5v2h-6v-2H8v-4H4v-4H2v-8h2V5h2z"/>
-  <path fill="#f51a9a" d="M7 5h6v2h5V5h7v3h2v7h-2v5h-2v4h-4v3h-6v-2H9v-4H6v-4H4v-7h2V7h1z"/>
-  <path fill="#ff68bd" d="M7 6h5v2h3v2h-3v2H9v-2H7zM18 5h4v2h-4z"/>
-  <path fill="#ffd0e9" d="M8 7h3v2H8zM11 9h2v2h-2z"/>
-  <path fill="#e80a88" d="M24 9h2v7h2v4h-2v4h-4v3h-4v-3h3v-2h3v-4h2v-5h-2z"/>
-  <path fill="#b5076c" d="M21 25h4v2h-4zM17 29h5v2h-5zM9 25h3v3H9z"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" shape-rendering="crispEdges">
+  <!-- Deep plum pixel outline -->
+  <path fill="#4a0739" d="M2 1h5v1h2V1h5v1h1v4h1v4h-1v2h-2v2h-2v1H5v-1H3v-2H1v-2H0V6h1V2h1z"/>
+  <!-- Main heart body -->
+  <path fill="#ed168e" d="M2 2h4v1h2v1h1V3h2V2h3v1h1v4h1v3h-1v2h-2v2h-2v1H5v-1H3v-2H1v-2H0V7h1V3h1z"/>
+  <!-- Bright pink face and subtle pixel shading -->
+  <path fill="#f51a9a" d="M3 3h3v1h2v1h1V4h2V3h2v4h1v3h-1v2h-2v2H6v-1H4v-2H2v-2H1V7h1V4h1z"/>
+  <path fill="#ff68bd" d="M3 3h3v1h2v2H6v1H4V6H3z"/>
+  <path fill="#ffd0e9" d="M4 4h2v1h1v1H5V5H4z"/>
+  <path fill="#c90072" d="M13 5h1v5h-1v2h-2v2H9v-1h2v-2h2v-2h1V7h-1z"/>
+  <path fill="#a90061" d="M10 14h2v-1h1v-1h1v-2h1v1h-1v2h-2v2h-2zM6 15h4v1H6z"/>
 </svg>
