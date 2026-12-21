@@ -10,100 +10,22 @@
   <link rel="icon" type="image/svg+xml" href="assets/icons/favicon.svg">
   <link rel="apple-touch-icon" sizes="180x180" href="assets/icons/apple-touch-icon.png">
   <style>
-    :root {
-      color-scheme: dark;
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
-      background: #10131b;
-      color: #f4f5f8;
-    }
+    :root { color-scheme: dark; font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif; background: #10131b; color: #f4f5f8; }
     * { box-sizing: border-box; }
     html, body { touch-action: manipulation; }
-    body {
-      min-height: 100vh;
-      min-height: 100dvh;
-      display: flex;
-      flex-direction: column;
-      margin: 0;
-      padding: max(58px, env(safe-area-inset-top)) 18px max(22px, env(safe-area-inset-bottom));
-      background:
-        radial-gradient(ellipse at 50% -15%, rgba(86, 103, 151, .22), transparent 55%),
-        #10131b;
-    }
-    main {
-      width: 100%;
-      max-width: 620px;
-      margin: 0 auto;
-      flex: 1;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-    }
-    .apps {
-      width: 100%;
-      display: grid;
-      grid-template-columns: repeat(2, minmax(0, 1fr));
-      column-gap: 22px;
-      row-gap: 42px;
-    }
-    .app {
-      display: flex;
-      min-width: 0;
-      flex-direction: column;
-      align-items: center;
-      gap: 12px;
-      padding: 0;
-      color: inherit;
-      text-decoration: none;
-      text-align: center;
-      -webkit-tap-highlight-color: transparent;
-    }
-    .app-mark {
-      display: block;
-      width: min(34vw, 124px);
-      height: min(34vw, 124px);
-      min-width: 100px;
-      min-height: 100px;
-      object-fit: contain;
-      border-radius: 0;
-      box-shadow: none;
-      transition: transform .16s ease, filter .16s ease;
-    }
+    body { min-height: 100vh; min-height: 100dvh; display: flex; flex-direction: column; margin: 0; padding: max(58px, env(safe-area-inset-top)) 18px max(22px, env(safe-area-inset-bottom)); background: radial-gradient(ellipse at 50% -15%, rgba(86, 103, 151, .22), transparent 55%), #10131b; }
+    main { width: 100%; max-width: 620px; margin: 0 auto; flex: 1; display: flex; align-items: center; justify-content: center; }
+    .apps { width: 100%; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; row-gap: 42px; }
+    .app { display: flex; min-width: 0; flex-direction: column; align-items: center; gap: 12px; padding: 0; color: inherit; text-decoration: none; text-align: center; -webkit-tap-highlight-color: transparent; }
+    .app-mark { display: block; width: min(34vw, 124px); height: min(34vw, 124px); min-width: 100px; min-height: 100px; object-fit: contain; border-radius: 0; box-shadow: none; transition: transform .16s ease, filter .16s ease; }
     .radiance .app-mark, .archmage .app-mark, .dnd .app-mark { mix-blend-mode: screen; }
-    .mage .app-mark, .blade .app-mark {
-      object-fit: cover;
-      border-radius: 28px;
-      box-shadow: 0 7px 18px rgba(0,0,0,.24);
-    }
-    .app-name {
-      display: block;
-      width: 100%;
-      max-width: 150px;
-      font-size: 14px;
-      font-weight: 550;
-      line-height: 1.25;
-      overflow-wrap: anywhere;
-    }
+    .mage .app-mark, .blade .app-mark { object-fit: cover; border-radius: 28px; box-shadow: 0 7px 18px rgba(0,0,0,.24); }
+    .app-name { display: block; width: 100%; max-width: 150px; font-size: 14px; font-weight: 550; line-height: 1.25; overflow-wrap: anywhere; }
     a.app:active .app-mark { transform: scale(.92); filter: brightness(1.12); }
     a.app:focus-visible { outline: 2px solid #aabaff; outline-offset: 5px; border-radius: 8px; }
-    footer {
-      width: 100%;
-      margin: auto auto 0;
-      padding-top: 28px;
-      color: #8792a6;
-      font-size: 10px;
-      font-weight: 600;
-      letter-spacing: .12em;
-      text-align: center;
-    }
-    @media (min-width: 600px) {
-      body { padding-top: 76px; }
-      .apps { column-gap: 32px; row-gap: 48px; }
-      .app-mark { width: 124px; height: 124px; }
-      .app-name { max-width: 170px; font-size: 15px; }
-    }
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { transition-duration: .01ms !important; }
-    }
+    footer { width: 100%; margin: auto auto 0; padding-top: 28px; color: #8792a6; font-size: 10px; font-weight: 600; letter-spacing: .12em; text-align: center; }
+    @media (min-width: 600px) { body { padding-top: 76px; } .apps { column-gap: 32px; row-gap: 48px; } .app-mark { width: 124px; height: 124px; } .app-name { max-width: 170px; font-size: 15px; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; } }
   </style>
 </head>
 <body>
@@ -113,34 +35,28 @@
         <img class="app-mark" src="assets/icons/radiance.svg" alt="Radiance Player Assistant icon" width="124" height="124">
         <span class="app-name">Radiance Player Assistant</span>
       </a>
-
       <a class="app archmage" href="https://hepburn4d.github.io/archmages-gate/">
         <img class="app-mark" src="assets/icons/archmages-gate.svg" alt="Archmage’s Gate Dashboard icon" width="124" height="124">
         <span class="app-name">Archmage’s Gate Dashboard</span>
       </a>
-
       <a class="app dnd" href="https://hepburn4d.github.io/Monster-App/">
-        <img class="app-mark" src="assets/icons/dnd-5-5e.jpg" alt="D&D 5.5e Toolkit icon" width="124" height="124">
+        <img class="app-mark" src="assets/icons/dnd-5-5e.png" alt="D&D 5.5e Toolkit icon" width="124" height="124">
         <span class="app-name">D&D 5.5e Toolkit</span>
       </a>
-
       <a class="app mage" href="https://hepburn4d.github.io/Mage-Knight-Companion-App/">
         <img class="app-mark" src="assets/icons/mage-knight.jpg" alt="Mage Knight Companion icon" width="124" height="124">
         <span class="app-name">Mage Knight Companion</span>
       </a>
-
       <a class="app heart" href="https://hepburn4d.github.io/Catico/">
         <img class="app-mark" src="assets/icons/our-first-game.png" alt="Pink pixel heart" width="124" height="124">
         <span class="app-name">Catico</span>
       </a>
-
       <a class="app blade" href="https://hepburn4d.github.io/Blade-Runner-RPG/">
         <img class="app-mark" src="assets/icons/blade-runner.svg" alt="Blade Runner RPG icon" width="124" height="124">
         <span class="app-name">Blade Runner RPG</span>
       </a>
     </section>
   </main>
-
   <footer>BUILD 1.2.0</footer>
 </body>
 </html>
