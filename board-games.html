@@ -12,7 +12,8 @@ body{margin:0;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-
 .shelf-wrap{max-width:900px;margin:0 auto;padding:12px;background:linear-gradient(135deg,#6c4227,#3a2419 45%,#5b3621);border:1px solid #956541;border-radius:13px;box-shadow:0 16px 35px #0008,inset 0 1px #d6a47755}
 .shelf{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px;background:#241810;padding:8px;border-radius:5px}
 .cubby{min-width:0;min-height:190px;padding:14px 7px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:0;background:linear-gradient(145deg,#3b281d,#2b1c14);border:1px solid #6d4b31;box-shadow:inset 0 2px 5px #0008,0 2px 0 #93633c;position:relative}
-.box-art{width:76%;max-width:128px;aspect-ratio:.78;position:relative;display:flex;align-items:flex-end;justify-content:center;padding:0;text-align:center;overflow:hidden;border:1px solid #d1a36e;border-radius:3px;background:linear-gradient(145deg,#59677a,#273345 60%,#1b2432);box-shadow:4px 5px 0 #120d0a,0 5px 12px #0007;transform:perspective(300px) rotateY(-3deg)}
+.box-wrap{position:relative;width:76%;max-width:128px;margin:10px 0 18px;flex:0 0 auto}
+.box-art{width:100%;max-width:none;aspect-ratio:.78;position:relative;display:flex;align-items:flex-end;justify-content:center;padding:0;text-align:center;overflow:hidden;border:1px solid #d1a36e;border-radius:3px;background:linear-gradient(145deg,#59677a,#273345 60%,#1b2432);box-shadow:4px 5px 0 #120d0a,0 5px 12px #0007;transform:perspective(300px) rotateY(-3deg)}
 .box-image{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
 .box-title{position:absolute;left:0;right:0;bottom:0;z-index:1;padding:18px 7px 9px;background:linear-gradient(transparent,#000d 38%);font-size:clamp(9px,2.6vw,12px);font-weight:750;line-height:1.18;text-shadow:0 1px 3px #000;overflow-wrap:anywhere}
 .box-art:before{content:"";position:absolute;left:0;top:0;bottom:0;width:7px;background:#ffffff18;border-right:1px solid #ffffff20}
@@ -21,14 +22,14 @@ body{margin:0;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-
 .cubby:nth-child(5n+3) .box-art{background:linear-gradient(145deg,#536e66,#263d3a 70%,#172a28)}
 .cubby:nth-child(5n+4) .box-art{background:linear-gradient(145deg,#765b7d,#3c2b49 70%,#251c30)}
 .cubby:nth-child(5n) .box-art{background:linear-gradient(145deg,#8a624d,#503024 70%,#2e1b18)}
-.expansion-count{position:absolute;top:-9px;right:-9px;z-index:2;min-width:27px;height:27px;padding:0 7px;display:grid;place-items:center;border:2px solid #f5d7a7;border-radius:20px;background:#34383f;color:white;font-size:12px;font-weight:800;box-shadow:0 2px 7px #0009}
-.player-count{position:absolute;left:-8px;top:-9px;z-index:2;min-width:31px;height:27px;padding:0 6px;display:grid;place-items:center;border:2px solid #c7d5e4;border-radius:20px;background:#314c65;color:#fff;font-size:11px;font-weight:800;box-shadow:0 2px 7px #0009;white-space:nowrap}
-.complexity-count{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);z-index:2;min-width:42px;height:23px;padding:0 7px;display:grid;place-items:center;border:1px solid #ffffffaa;border-radius:4px;color:#fff;font-size:11px;font-weight:800;text-shadow:0 1px 2px #0009;box-shadow:0 2px 6px #0008;white-space:nowrap}
+.expansion-count{position:absolute;top:-10px;right:-10px;z-index:2;min-width:27px;height:27px;padding:0 7px;display:grid;place-items:center;border:2px solid #f5d7a7;border-radius:20px;background:#34383f;color:white;font-size:12px;font-weight:800;box-shadow:0 2px 7px #0009}
+.player-count{position:absolute;left:-10px;top:-10px;z-index:2;min-width:31px;height:27px;padding:0 6px;display:grid;place-items:center;border:2px solid #c7d5e4;border-radius:20px;background:#314c65;color:#fff;font-size:11px;font-weight:800;box-shadow:0 2px 7px #0009;white-space:nowrap}
+.complexity-count{position:absolute;bottom:-13px;left:50%;transform:translateX(-50%);z-index:2;min-width:42px;height:23px;padding:0 7px;display:grid;place-items:center;border:1px solid #ffffffaa;border-radius:4px;color:#fff;font-size:11px;font-weight:800;text-shadow:0 1px 2px #0009;box-shadow:0 2px 6px #0008;white-space:nowrap}
 \n.game-name{width:100%;min-height:34px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:600;line-height:1.22;color:#e8e0d7;overflow-wrap:anywhere}
 .home{position:fixed;right:18px;bottom:max(18px,env(safe-area-inset-bottom));z-index:5;width:54px;height:54px;display:grid;place-items:center;border:1px solid #ffffff35;border-radius:13px;background:linear-gradient(145deg,#343e55,#1b2334);color:#fff;text-decoration:none;box-shadow:0 7px 22px #0009;backdrop-filter:blur(12px);-webkit-tap-highlight-color:transparent}
 .home svg{width:23px;height:23px}
 .home:active{transform:scale(.94)}
-@media(min-width:540px){body{padding-left:22px;padding-right:22px}.shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:10px}.cubby{min-height:230px;padding:14px 10px}.box-art{max-width:145px}.game-name{font-size:13px;min-height:38px}}
+@media(min-width:540px){body{padding-left:22px;padding-right:22px}.shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:10px}.cubby{min-height:230px;padding:14px 10px}.box-wrap{max-width:145px}.game-name{font-size:13px;min-height:38px}}
 @media(min-width:760px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr));max-width:680px;margin:0 auto}.cubby{min-height:250px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
@@ -102,13 +103,15 @@ fetch("board-games.json").then(r=>{if(!r.ok)throw new Error("Could not load coll
  document.getElementById("clear-filters").addEventListener("click",()=>{playerFilter.value="";complexityFilter.value="";timeFilter.value="";applyFilters();});
  games.forEach(game=>{
   const cubby=document.createElement("article");cubby.className="cubby";
+  const wrap=document.createElement("div");wrap.className="box-wrap";
   const art=document.createElement("div");art.className="box-art";
   if(game.image){const image=document.createElement("img");image.className="box-image";image.src=game.image;image.alt=game.name+" box cover";image.loading="lazy";image.decoding="async";image.onerror=()=>image.remove();art.append(image)}
   const title=document.createElement("span");title.className="box-title";title.textContent=game.name;art.append(title);
-  if(game.players){const players=document.createElement("span");players.className="player-count";players.textContent=game.players+" 👤";players.title=game.players+" players";players.setAttribute("aria-label",game.players+" players");art.append(players)}
-  if(Number.isFinite(game.complexity)){const badge=document.createElement("span");badge.className="complexity-count";badge.textContent=game.complexity.toFixed(2);badge.title="BGG complexity: "+game.complexity.toFixed(2)+" / 5";badge.setAttribute("aria-label","BGG complexity "+game.complexity.toFixed(2)+" out of 5");badge.style.backgroundColor=complexityColour(game.complexity);art.append(badge)}
-  if(game.expansions>0){const badge=document.createElement("span");badge.className="expansion-count";badge.textContent=game.expansions+" Exp";badge.setAttribute("aria-label",game.expansions+" expansions");badge.title=game.expansions+" expansions";art.append(badge)}
-  cubby.append(art);shelf.append(cubby);cards.push({game,cubby});
+  wrap.append(art);
+  if(game.players){const players=document.createElement("span");players.className="player-count";players.textContent=game.players+" 👤";players.title=game.players+" players";players.setAttribute("aria-label",game.players+" players");wrap.append(players)}
+  if(Number.isFinite(game.complexity)){const badge=document.createElement("span");badge.className="complexity-count";badge.textContent=game.complexity.toFixed(2);badge.title="BGG complexity: "+game.complexity.toFixed(2)+" / 5";badge.setAttribute("aria-label","BGG complexity "+game.complexity.toFixed(2)+" out of 5");badge.style.backgroundColor=complexityColour(game.complexity);wrap.append(badge)}
+  if(game.expansions>0){const badge=document.createElement("span");badge.className="expansion-count";badge.textContent=game.expansions+" Exp";badge.setAttribute("aria-label",game.expansions+" expansions");badge.title=game.expansions+" expansions";wrap.append(badge)}
+  cubby.append(wrap);shelf.append(cubby);cards.push({game,cubby});
  });
  applyFilters();
 }).catch(error=>{console.error("Could not load board game collection:",error);});
