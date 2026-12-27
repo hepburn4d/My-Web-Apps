@@ -62,7 +62,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/385720/dustrunner",
       "playTimeMin": 20,
       "playTimeMax": 40,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/385720/dustrunner"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/385720/dustrunner",
+      "image": "https://www.pnparcade.com/cdn/shop/files/d1_b9e5c382-4f28-4af0-9047-bb4b60b8161c_1024x1024.png?v=1709296949"
     },
     {
       "id": "the-last-lighthouse",
@@ -74,7 +75,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/378117/the-last-lighthouse",
       "playTimeMin": 20,
       "playTimeMax": 20,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/378117/the-last-lighthouse"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/378117/the-last-lighthouse",
+      "image": "https://buttonshygames.com/cdn/shop/files/TheLastLighthouse-Promo3dBox_266db339-9cf7-4399-ad39-80922f1eb4b5.png?v=1777458562"
     },
     {
       "id": "fellowship-of-the-ring",
@@ -112,7 +114,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/373828/galdors-grip",
       "playTimeMin": 30,
       "playTimeMax": 45,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/373828/galdors-grip"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/373828/galdors-grip",
+      "image": "https://www.goblins.net/files/styles/inline_full/public/images/galdor-s-grip-infinitejest-01.jpg?itok=xxTKWIYl"
     },
     {
       "id": "a-gentle-rain",
@@ -202,7 +205,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/77423/the-lord-of-the-rings-the-card-game",
       "playTimeMin": 30,
       "playTimeMax": 60,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/77423/the-lord-of-the-rings-the-card-game"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/77423/the-lord-of-the-rings-the-card-game",
+      "image": "https://static.gamesmen.com.au/media/catalog/product/cache/57ddbad6affa8d28869fa47188b75842/t/h/the_lord_of_the_rings_the_card_game_2_.jpg"
     },
     {
       "id": "love-letter",
