@@ -49,7 +49,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/382035/cursed",
       "playTimeMin": 3,
       "playTimeMax": 10,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/382035/cursed"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/382035/cursed",
+      "image": "https://www.woodentreegames.de/cdn/shop/files/ac8fc516-122d-45ef-a25d-6bdadabec31c.png?v=1735724932&width=1946"
     },
     {
       "id": "dustrunner",
@@ -213,7 +214,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/129622/love-letter",
       "playTimeMin": 20,
       "playTimeMax": 20,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/129622/love-letter"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/129622/love-letter",
+      "image": "https://www.mastermindtoys.com/cdn/shop/files/love-letter-247455-7871703.jpg?v=1754613144&width=2000"
     },
     {
       "id": "mage-knight",
@@ -225,7 +227,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/96848/mage-knight-board-game",
       "playTimeMin": 60,
       "playTimeMax": 240,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/96848/mage-knight-board-game"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/96848/mage-knight-board-game",
+      "image": "https://shop.wizkids.com/cdn/shop/files/70495_mage_knight_box_wht__1_41f01627-8456-4bed-a459-73e7893d91fc_1024x1024.jpg?v=1697145448"
     },
     {
       "id": "maquis",
@@ -288,7 +291,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/456213",
       "playTimeMin": 90,
       "playTimeMax": 150,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/456213"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/456213",
+      "image": "https://imgcdn.gamefound.com/projectupdate/projects/6513/5e4a5906-ff63-4c81-8ec0-537e898f787a.webp"
     },
     {
       "id": "rove",
@@ -300,7 +304,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/342562/rove-results-oriented-versatile-explorer",
       "playTimeMin": 15,
       "playTimeMax": 15,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/342562/rove-results-oriented-versatile-explorer"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/342562/rove-results-oriented-versatile-explorer",
+      "image": "https://www.boardgamesdallas.com/cdn/shop/files/BSY052961_web_Front__55870.1764955642_580x.webp?v=1778531603"
     },
     {
       "id": "regicide",
@@ -416,7 +421,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/192135/too-many-bones",
       "playTimeMin": 60,
       "playTimeMax": 120,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/192135/too-many-bones"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/192135/too-many-bones",
+      "image": "https://i5.walmartimages.com/seo/Chip-Theory-Games-Too-Many-Bones-3rd-Edition-Small-Box-Edition-New_0f0661ef-409a-4ed1-ad32-ab97b32168cf.8167e57f49be2f5b48baa123f5fbb326.jpeg"
     },
     {
       "id": "warps-edge",
@@ -428,7 +434,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/296237",
       "playTimeMin": 30,
       "playTimeMax": 45,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/296237"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/296237",
+      "image": "https://cdn1.philibertnet.com/828276/warp-s-edge-0810011720725.jpg"
     },
     {
       "id": "wobbly-life",
@@ -440,7 +447,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/474482",
       "playTimeMin": 30,
       "playTimeMax": 60,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/474482"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/474482",
+      "image": "https://images.leadconnectorhq.com/image/f_webp/q_80/r_800/u_https%3A/assets.cdn.filesafe.space/TVVLV1tmvx6cc9hJKf7r/media/6a46c282eb5101f8dccd916d.png"
     },
     {
       "id": "hot-streak",
@@ -452,7 +460,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/446497/hot-streak",
       "playTimeMin": 20,
       "playTimeMax": 20,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/446497/hot-streak"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/446497/hot-streak",
+      "image": "https://bearhugs.in/cdn/shop/files/BHS-PI-2026-06-06T091413.403.webp?v=1780717541&width=1946"
     }
   ]
 }
