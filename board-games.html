@@ -76,7 +76,7 @@ fetch("board-games.json").then(r=>{if(!r.ok)throw new Error("Could not load coll
   }
   const t=timeFilter.value;
   if(t&&Number.isFinite(game.playTimeMin)&&Number.isFinite(game.playTimeMax)){
-   const bands={short:[0,30],medium:[30,60],long:[60,120],epic:[120,Infinity]};
+   const bands={short:[0,29],medium:[30,59],long:[60,120],epic:[121,Infinity]};
    const [lo,hi]=bands[t];if(game.playTimeMax<lo||game.playTimeMin>hi)return false;
   }
   return true;
