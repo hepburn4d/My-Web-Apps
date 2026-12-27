@@ -31,26 +31,37 @@ body{margin:0;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-
 @media(min-width:760px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr));max-width:680px;margin:0 auto}.cubby{min-height:250px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
-.filter-panel{max-width:900px;margin:0 auto 12px;padding:12px;border:1px solid #343b49;border-radius:12px;background:linear-gradient(145deg,#1c2230,#151a24);box-shadow:0 8px 20px #0004}
-.filter-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;font-size:14px;font-weight:750;letter-spacing:.01em}
-.clear-filters{border:1px solid #596273;border-radius:7px;background:#252d3b;color:#e9edf5;padding:7px 12px;font:inherit;font-size:12px;font-weight:650}
-.filter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
-.filter-field{display:flex;flex-direction:column;gap:5px;min-width:0;color:#b9c2d1;font-size:11px;font-weight:650}
-.filter-field:last-child{grid-column:1/-1}
-.filter-field select{width:100%;min-height:42px;padding:0 10px;border:1px solid #424b5c;border-radius:8px;background:#252d3b;color:#f4f5f8;font:inherit;font-size:13px;font-weight:550}
-.filter-results{margin:9px 0 0;color:#9da6b8;font-size:11px}
+.filter-panel{max-width:900px;margin:0 auto 12px;border:1px solid #343b49;border-radius:12px;background:linear-gradient(145deg,#1c2230,#151a24);box-shadow:0 8px 20px #0004;overflow:hidden}
+.filter-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 13px}
+.filter-toggle{display:flex;align-items:center;gap:11px;flex:1;min-height:42px;padding:0;border:0;background:transparent;color:#f4f5f8;text-align:left;font:inherit;font-size:14px;font-weight:750;letter-spacing:.01em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.filter-toggle-icon{width:30px;height:30px;flex:0 0 30px;display:grid;place-items:center;border:1px solid #596273;border-radius:8px;background:#252d3b;color:#fff;font-size:25px;font-weight:400;line-height:1;transform:rotate(0);transition:transform .22s ease}
+.filter-toggle[aria-expanded="true"] .filter-toggle-icon{transform:rotate(45deg)}
+.filter-toggle:focus-visible,.clear-filters:focus-visible,.filter-field select:focus-visible{outline:2px solid #9ab9e8;outline-offset:2px}
+.clear-filters{min-height:38px;border:1px solid #596273;border-radius:8px;background:#252d3b;color:#e9edf5;padding:0 13px;font:inherit;font-size:12px;font-weight:650;touch-action:manipulation}
+.filter-content{padding:0 13px 13px}
+.filter-content[hidden]{display:none}
+.filter-grid{display:grid;grid-template-columns:1fr;gap:11px}
+.filter-field{display:flex;flex-direction:column;gap:6px;min-width:0;color:#c3ccda;font-size:12px;font-weight:650}
+.filter-field select{appearance:none;-webkit-appearance:none;width:100%;min-height:50px;padding:0 42px 0 14px;border:1px solid #485367;border-radius:10px;background-color:#252d3b;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none' stroke='%23dce4f0' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;color:#f4f5f8;font:inherit;font-size:16px;font-weight:550;touch-action:manipulation}
+.filter-results{margin:11px 0 0;color:#aab4c4;font-size:12px}
 .cubby[hidden]{display:none}
-@media(min-width:540px){.filter-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.filter-field:last-child{grid-column:auto}}
+@media(min-width:540px){.filter-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){.filter-toggle-icon{transition:none}}
 </style>
 </head>
 <body>
 <main>
 <div class="filter-panel" aria-label="Filter games">
- <div class="filter-heading"><span>Filter games</span><button type="button" id="clear-filters" class="clear-filters">Clear</button></div>
- <div class="filter-grid">
-  <label class="filter-field"><span>Players</span><select id="player-filter"><option value="">Any</option><option value="1">1 player</option><option value="2">2 players</option><option value="3">3 players</option><option value="4">4 players</option><option value="5">5+ players</option></select></label>
-  <label class="filter-field"><span>Complexity</span><select id="complexity-filter"><option value="">Any</option><option value="light">Light · under 2</option><option value="medium">Medium · 2–3</option><option value="heavy">Heavy · 3–4</option><option value="very-heavy">Very heavy · 4+</option></select></label>
-  <label class="filter-field"><span>Playing time</span><select id="time-filter"><option value="">Any</option><option value="short">Under 30 min</option><option value="medium">30–60 min</option><option value="long">60–120 min</option><option value="epic">Over 120 min</option></select></label>
+ <div class="filter-heading">
+  <button type="button" id="filter-toggle" class="filter-toggle" aria-expanded="false" aria-controls="filter-content"><span class="filter-toggle-icon" aria-hidden="true">+</span><span>Filters</span></button>
+  <button type="button" id="clear-filters" class="clear-filters">Clear</button>
+ </div>
+ <div class="filter-content" id="filter-content" hidden>
+  <div class="filter-grid">
+   <label class="filter-field"><span>Players</span><select id="player-filter"><option value="">Any number</option><option value="1">1 player</option><option value="2">2 players</option><option value="3">3 players</option><option value="4">4 players</option><option value="5">5+ players</option></select></label>
+   <label class="filter-field"><span>Complexity</span><select id="complexity-filter"><option value="">Any complexity</option><option value="light">Light · under 2</option><option value="medium">Medium · 2–3</option><option value="heavy">Heavy · 3–4</option><option value="very-heavy">Very heavy · 4+</option></select></label>
+   <label class="filter-field"><span>Playing time</span><select id="time-filter"><option value="">Any duration</option><option value="short">Under 30 min</option><option value="medium">30–60 min</option><option value="long">60–120 min</option><option value="epic">Over 120 min</option></select></label>
+  </div>
  </div>
  <p class="filter-results" id="filter-results" aria-live="polite"></p>
 </div><div class="shelf-wrap"><section class="shelf" id="shelf" aria-label="Board game collection"></section></div></main>
@@ -63,6 +74,9 @@ fetch("board-games.json").then(r=>{if(!r.ok)throw new Error("Could not load coll
  const complexityFilter=document.getElementById("complexity-filter");
  const timeFilter=document.getElementById("time-filter");
  const results=document.getElementById("filter-results");
+ const filterToggle=document.getElementById("filter-toggle");
+ const filterContent=document.getElementById("filter-content");
+ filterToggle.addEventListener("click",()=>{const expanded=filterToggle.getAttribute("aria-expanded")==="true";filterToggle.setAttribute("aria-expanded",String(!expanded));filterContent.hidden=expanded;});
  const cards=[];
  function matches(game){
   const p=playerFilter.value;
