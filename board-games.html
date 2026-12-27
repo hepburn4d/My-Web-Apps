@@ -32,9 +32,9 @@ body{margin:0;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
 
 .filter-panel{max-width:900px;margin:0 auto 12px;border:1px solid #343b49;border-radius:12px;background:linear-gradient(145deg,#1c2230,#151a24);box-shadow:0 8px 20px #0004;overflow:hidden}
-.filter-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 13px}
-.filter-toggle{display:flex;align-items:center;gap:11px;flex:1;min-height:42px;padding:0;border:0;background:transparent;color:#f4f5f8;text-align:left;font:inherit;font-size:14px;font-weight:750;letter-spacing:.01em;cursor:pointer;-webkit-tap-highlight-color:transparent}
-.filter-toggle-icon{width:30px;height:30px;flex:0 0 30px;display:grid;place-items:center;border:1px solid #596273;border-radius:8px;background:#252d3b;color:#fff;font-size:25px;font-weight:400;line-height:1;transform:rotate(0);transition:transform .22s ease}
+.filter-heading{display:flex;align-items:center;justify-content:space-between;gap:10px;padding:8px 13px}
+.filter-toggle{display:flex;align-items:center;gap:8px;flex:0 0 auto;min-height:38px;padding:0;border:0;background:transparent;color:#f4f5f8;text-align:left;font:inherit;font-size:14px;font-weight:750;letter-spacing:.01em;cursor:pointer;-webkit-tap-highlight-color:transparent}
+.filter-toggle-icon{width:22px;height:30px;flex:0 0 22px;display:grid;place-items:center;border:0;border-radius:0;background:transparent;color:#fff;font-size:27px;font-weight:350;line-height:1;transform:rotate(0);transition:transform .22s ease}
 .filter-toggle[aria-expanded="true"] .filter-toggle-icon{transform:rotate(45deg)}
 .filter-toggle:focus-visible,.clear-filters:focus-visible,.filter-field select:focus-visible{outline:2px solid #9ab9e8;outline-offset:2px}
 .clear-filters{min-height:38px;border:1px solid #596273;border-radius:8px;background:#252d3b;color:#e9edf5;padding:0 13px;font:inherit;font-size:12px;font-weight:650;touch-action:manipulation}
@@ -43,7 +43,7 @@ body{margin:0;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-
 .filter-grid{display:grid;grid-template-columns:1fr;gap:11px}
 .filter-field{display:flex;flex-direction:column;gap:6px;min-width:0;color:#c3ccda;font-size:12px;font-weight:650}
 .filter-field select{appearance:none;-webkit-appearance:none;width:100%;min-height:50px;padding:0 42px 0 14px;border:1px solid #485367;border-radius:10px;background-color:#252d3b;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 16 16' fill='none' stroke='%23dce4f0' stroke-width='1.8' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m3 6 5 5 5-5'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 14px center;color:#f4f5f8;font:inherit;font-size:16px;font-weight:550;touch-action:manipulation}
-.filter-results{margin:11px 0 0;color:#aab4c4;font-size:12px}
+.filter-results{flex:1;min-width:0;margin:0;color:#aab4c4;font-size:12px;text-align:right;white-space:nowrap}
 .cubby[hidden]{display:none}
 @media(min-width:540px){.filter-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
 @media(prefers-reduced-motion:reduce){.filter-toggle-icon{transition:none}}
@@ -54,6 +54,7 @@ body{margin:0;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-
 <div class="filter-panel" aria-label="Filter games">
  <div class="filter-heading">
   <button type="button" id="filter-toggle" class="filter-toggle" aria-expanded="false" aria-controls="filter-content"><span class="filter-toggle-icon" aria-hidden="true">+</span><span>Filters</span></button>
+  <p class="filter-results" id="filter-results" aria-live="polite"></p>
   <button type="button" id="clear-filters" class="clear-filters">Clear</button>
  </div>
  <div class="filter-content" id="filter-content" hidden>
@@ -63,7 +64,6 @@ body{margin:0;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-
    <label class="filter-field"><span>Playing time</span><select id="time-filter"><option value="">Any duration</option><option value="short">Under 30 min</option><option value="medium">30–60 min</option><option value="long">60–120 min</option><option value="epic">Over 120 min</option></select></label>
   </div>
  </div>
- <p class="filter-results" id="filter-results" aria-live="polite"></p>
 </div><div class="shelf-wrap"><section class="shelf" id="shelf" aria-label="Board game collection"></section></div></main>
 <a class="home" href="index.html" aria-label="Return to app home" title="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v11h14V9M9 20v-7h6v7"/></svg></a>
 <script>
