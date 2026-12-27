@@ -45,7 +45,8 @@ fetch("board-games.json").then(r=>{if(!r.ok)throw new Error("Could not load coll
   const cubby=document.createElement("article");cubby.className="cubby";
   const art=document.createElement("div");art.className="box-art";
   const title=document.createElement("span");title.className="box-title";title.textContent=game.name;art.append(title);
-  if(game.players){const players=document.createElement("span");players.className="player-count";players.textContent=game.players;players.title=game.players+" players";players.setAttribute("aria-label",game.players+" players");art.append(players)}\n  if(game.expansions>0){const badge=document.createElement("span");badge.className="expansion-count";badge.textContent=game.expansions;badge.setAttribute("aria-label",game.expansions+" expansions");badge.title=game.expansions+" expansions";art.append(badge)}
+  if(game.players){const players=document.createElement("span");players.className="player-count";players.textContent=game.players;players.title=game.players+" players";players.setAttribute("aria-label",game.players+" players");art.append(players)}
+  if(game.expansions>0){const badge=document.createElement("span");badge.className="expansion-count";badge.textContent=game.expansions;badge.setAttribute("aria-label",game.expansions+" expansions");badge.title=game.expansions+" expansions";art.append(badge)}
   const name=document.createElement("div");name.className="game-name";name.textContent=game.name;
   cubby.append(art,name);shelf.append(cubby);
  });
