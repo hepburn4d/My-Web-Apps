@@ -56,10 +56,12 @@
     },
     {
       "id": "fellowship-of-the-ring",
-      "name": "The Fellowship of the Ring: Trick-Taking Game",
+      "name": "The Lord of the Rings: The Fellowship of the Ring – Trick-Taking Game",
       "expansions": 0,
       "players": "1–4",
-      "playerSource": "https://boardgamegeek.com/boardgame/429293/the-fellowship-of-the-ring-trick-taking-game"
+      "playerSource": "https://boardgamegeek.com/boardgame/429293",
+      "complexity": 1.93,
+      "complexitySource": "https://boardgamegeek.com/boardgame/429293"
     },
     {
       "id": "for-northwood",
@@ -201,7 +203,9 @@
       "name": "Radiance",
       "expansions": 0,
       "players": "1–2",
-      "playerSource": "https://boardgamegeek.com/boardgame/456213/radiance"
+      "playerSource": "https://boardgamegeek.com/boardgame/456213",
+      "complexity": 4.24,
+      "complexitySource": "https://boardgamegeek.com/boardgame/456213"
     },
     {
       "id": "rove",
@@ -298,14 +302,18 @@
       "name": "Warp's Edge",
       "expansions": 0,
       "players": "1",
-      "playerSource": "https://boardgamegeek.com/boardgame/296237/warps-edge"
+      "playerSource": "https://boardgamegeek.com/boardgame/296237",
+      "complexity": 2.38,
+      "complexitySource": "https://boardgamegeek.com/boardgame/296237"
     },
     {
       "id": "wobbly-life",
       "name": "Wobbly Life: The Board Game",
       "expansions": 0,
       "players": "1–4",
-      "playerSource": "https://boardgamegeek.com/boardgame/474482/wobbly-life-the-board-game-pre-order"
+      "playerSource": "https://boardgamegeek.com/boardgame/474482",
+      "complexity": 2,
+      "complexitySource": "https://boardgamegeek.com/boardgame/474482"
     },
     {
       "id": "hot-streak",
