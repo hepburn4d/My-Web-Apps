@@ -8,12 +8,16 @@
     {
       "id": "arkham-horror-card-game",
       "name": "Arkham Horror: The Card Game",
-      "expansions": 2
+      "expansions": 2,
+      "players": "1–2",
+      "playerSource": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game"
     },
     {
       "id": "behold-rome",
       "name": "Behold: Rome",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1",
+      "playerSource": "https://boardgamegeek.com/boardgame/431053/behold-rome"
     },
     {
       "id": "bookshelf",
@@ -23,17 +27,23 @@
     {
       "id": "cursed",
       "name": "Cursed!?",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1",
+      "playerSource": "https://boardgamegeek.com/boardgame/382035/cursed"
     },
     {
       "id": "dragons-of-etchinstone",
       "name": "Dragons of Etchinstone",
-      "expansions": 2
+      "expansions": 2,
+      "players": "1",
+      "playerSource": "https://boardgamegeek.com/boardgame/367086/dragons-of-etchinstone"
     },
     {
       "id": "dustrunner",
       "name": "Dustrunner",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1",
+      "playerSource": "https://boardgamegeek.com/boardgame/385720/dustrunner"
     },
     {
       "id": "fallout-lockdown",
@@ -43,7 +53,9 @@
     {
       "id": "fellowship-of-the-ring",
       "name": "The Fellowship of the Ring: Trick-Taking Game",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1–4",
+      "playerSource": "https://boardgamegeek.com/boardgame/429293/the-fellowship-of-the-ring-trick-taking-game"
     },
     {
       "id": "for-konoha",
@@ -53,27 +65,37 @@
     {
       "id": "galdors-grip",
       "name": "Galdor's Grip",
-      "expansions": 3
+      "expansions": 3,
+      "players": "1",
+      "playerSource": "https://boardgamegeek.com/boardgame/373828/galdors-grip"
     },
     {
       "id": "a-gentle-rain",
       "name": "A Gentle Rain",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1",
+      "playerSource": "https://boardgamegeek.com/boardgame/334011/a-gentle-rain"
     },
     {
       "id": "gloomhaven",
       "name": "Gloomhaven",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1–4",
+      "playerSource": "https://boardgamegeek.com/boardgame/174430/gloomhaven"
     },
     {
       "id": "jaws-of-the-lion",
       "name": "Gloomhaven: Jaws of the Lion",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1–4",
+      "playerSource": "https://boardgamegeek.com/boardgame/291457/gloomhaven-jaws-of-the-lion"
     },
     {
       "id": "last-lighthouse",
       "name": "The Last Lighthouse",
-      "expansions": 4
+      "expansions": 4,
+      "players": "1",
+      "playerSource": "https://boardgamegeek.com/boardgame/378117/the-last-lighthouse"
     },
     {
       "id": "legend-of-zelda-palm-of-time",
@@ -88,22 +110,30 @@
     {
       "id": "the-loop",
       "name": "The LOOP",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1–4",
+      "playerSource": "https://boardgamegeek.com/boardgame/316412/the-loop"
     },
     {
       "id": "lord-of-the-rings-card-game",
       "name": "The Lord of the Rings: The Card Game",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1–4",
+      "playerSource": "https://boardgamegeek.com/boardgame/77423/the-lord-of-the-rings-the-card-game"
     },
     {
       "id": "love-letter",
       "name": "Love Letter",
-      "expansions": 0
+      "expansions": 0,
+      "players": "2–4",
+      "playerSource": "https://boardgamegeek.com/boardgame/129622/love-letter"
     },
     {
       "id": "mage-knight",
       "name": "Mage Knight Board Game",
-      "expansions": 4
+      "expansions": 4,
+      "players": "1–4",
+      "playerSource": "https://boardgamegeek.com/boardgame/96848/mage-knight-board-game"
     },
     {
       "id": "mgs-shadow-moses",
@@ -113,12 +143,16 @@
     {
       "id": "a-nice-cuppa",
       "name": "A Nice Cuppa",
-      "expansions": 1
+      "expansions": 1,
+      "players": "1",
+      "playerSource": "https://boardgamegeek.com/boardgame/408839/a-nice-cuppa"
     },
     {
       "id": "one-for-sorrow",
       "name": "One for Sorrow",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1",
+      "playerSource": "https://boardgamegeek.com/boardgame/441559/one-for-sorrow"
     },
     {
       "id": "pokemon-in-my-pocket",
@@ -128,12 +162,16 @@
     {
       "id": "radiance",
       "name": "Radiance",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1–2",
+      "playerSource": "https://boardgamegeek.com/boardgame/456213/radiance"
     },
     {
       "id": "rove",
       "name": "ROVE: Results-Oriented Versatile Explorer",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1",
+      "playerSource": "https://boardgamegeek.com/boardgame/342562/rove-results-oriented-versatile-explorer"
     },
     {
       "id": "slay-the-spire-regicide",
@@ -143,17 +181,23 @@
     {
       "id": "sleeping-gods",
       "name": "Sleeping Gods",
-      "expansions": 1
+      "expansions": 1,
+      "players": "1–4",
+      "playerSource": "https://boardgamegeek.com/boardgame/255984/sleeping-gods"
     },
     {
       "id": "small-fjords",
       "name": "Small Fjords",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1–2",
+      "playerSource": "https://boardgamegeek.com/boardgame/15511/fjords"
     },
     {
       "id": "space-hulk-death-angel",
       "name": "Space Hulk: Death Angel – The Card Game",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1–6",
+      "playerSource": "https://boardgamegeek.com/boardgame/71721/space-hulk-death-angel-the-card-game"
     },
     {
       "id": "stalker-artefacts",
@@ -168,27 +212,37 @@
     {
       "id": "this-war-of-mine",
       "name": "This War of Mine: The Board Game",
-      "expansions": 1
+      "expansions": 1,
+      "players": "1–6",
+      "playerSource": "https://boardgamegeek.com/boardgame/188920/this-war-of-mine-the-board-game"
     },
     {
       "id": "tinderblox",
       "name": "Tinderblox",
-      "expansions": 0
+      "expansions": 0,
+      "players": "2–6",
+      "playerSource": "https://boardgamegeek.com/boardgame/295192/tinderblox"
     },
     {
       "id": "too-many-bones",
       "name": "Too Many Bones",
-      "expansions": 3
+      "expansions": 3,
+      "players": "1–4",
+      "playerSource": "https://boardgamegeek.com/boardgame/192135/too-many-bones"
     },
     {
       "id": "warps-edge",
       "name": "Warp's Edge",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1",
+      "playerSource": "https://boardgamegeek.com/boardgame/296237/warps-edge"
     },
     {
       "id": "wobbly-life",
       "name": "Wobbly Life: The Board Game",
-      "expansions": 0
+      "expansions": 0,
+      "players": "1–4",
+      "playerSource": "https://boardgamegeek.com/boardgame/474482/wobbly-life-the-board-game-pre-order"
     }
   ]
 }
