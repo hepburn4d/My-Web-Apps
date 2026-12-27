@@ -7,7 +7,10 @@
       "players": "1–2",
       "playerSource": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game",
       "complexity": 3.57,
-      "complexitySource": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game"
+      "complexitySource": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game",
+      "playTimeMin": 60,
+      "playTimeMax": 120,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game"
     },
     {
       "id": "behold-rome",
@@ -16,7 +19,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/431053/behold-rome",
       "complexity": 3.14,
-      "complexitySource": "https://boardgamegeek.com/boardgame/431053/behold-rome"
+      "complexitySource": "https://boardgamegeek.com/boardgame/431053/behold-rome",
+      "playTimeMin": 60,
+      "playTimeMax": 60,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/431053/behold-rome"
     },
     {
       "id": "bookshelf",
@@ -25,7 +31,10 @@
       "players": "1–6",
       "playerSource": "https://boardgamegeek.com/boardgame/458571/bookshelf",
       "complexity": 1.11,
-      "complexitySource": "https://boardgamegeek.com/boardgame/458571/bookshelf"
+      "complexitySource": "https://boardgamegeek.com/boardgame/458571/bookshelf",
+      "playTimeMin": 15,
+      "playTimeMax": 20,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/458571/bookshelf"
     },
     {
       "id": "cursed",
@@ -34,7 +43,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/382035/cursed",
       "complexity": 1.12,
-      "complexitySource": "https://boardgamegeek.com/boardgame/382035/cursed"
+      "complexitySource": "https://boardgamegeek.com/boardgame/382035/cursed",
+      "playTimeMin": 3,
+      "playTimeMax": 10,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/382035/cursed"
     },
     {
       "id": "dustrunner",
@@ -43,7 +55,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/385720/dustrunner",
       "complexity": 1.82,
-      "complexitySource": "https://boardgamegeek.com/boardgame/385720/dustrunner"
+      "complexitySource": "https://boardgamegeek.com/boardgame/385720/dustrunner",
+      "playTimeMin": 20,
+      "playTimeMax": 40,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/385720/dustrunner"
     },
     {
       "id": "the-last-lighthouse",
@@ -52,7 +67,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/378117/the-last-lighthouse",
       "complexity": 1.76,
-      "complexitySource": "https://boardgamegeek.com/boardgame/378117/the-last-lighthouse"
+      "complexitySource": "https://boardgamegeek.com/boardgame/378117/the-last-lighthouse",
+      "playTimeMin": 20,
+      "playTimeMax": 20,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/378117/the-last-lighthouse"
     },
     {
       "id": "fellowship-of-the-ring",
@@ -61,7 +79,10 @@
       "players": "1–4",
       "playerSource": "https://boardgamegeek.com/boardgame/429293",
       "complexity": 1.93,
-      "complexitySource": "https://boardgamegeek.com/boardgame/429293"
+      "complexitySource": "https://boardgamegeek.com/boardgame/429293",
+      "playTimeMin": 20,
+      "playTimeMax": 20,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/429293"
     },
     {
       "id": "for-northwood",
@@ -70,7 +91,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/334661/for-northwood",
       "complexity": 1.7,
-      "complexitySource": "https://boardgamegeek.com/boardgame/334661/for-northwood"
+      "complexitySource": "https://boardgamegeek.com/boardgame/334661/for-northwood",
+      "playTimeMin": 15,
+      "playTimeMax": 30,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/334661/for-northwood"
     },
     {
       "id": "galdors-grip",
@@ -79,7 +103,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/373828/galdors-grip",
       "complexity": 2.08,
-      "complexitySource": "https://boardgamegeek.com/boardgame/373828/galdors-grip"
+      "complexitySource": "https://boardgamegeek.com/boardgame/373828/galdors-grip",
+      "playTimeMin": 30,
+      "playTimeMax": 45,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/373828/galdors-grip"
     },
     {
       "id": "a-gentle-rain",
@@ -88,7 +115,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/334011/a-gentle-rain",
       "complexity": 1.11,
-      "complexitySource": "https://boardgamegeek.com/boardgame/334011/a-gentle-rain"
+      "complexitySource": "https://boardgamegeek.com/boardgame/334011/a-gentle-rain",
+      "playTimeMin": 15,
+      "playTimeMax": 15,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/334011/a-gentle-rain"
     },
     {
       "id": "gloomhaven",
@@ -97,7 +127,10 @@
       "players": "1–4",
       "playerSource": "https://boardgamegeek.com/boardgame/174430/gloomhaven",
       "complexity": 3.92,
-      "complexitySource": "https://boardgamegeek.com/boardgame/174430/gloomhaven"
+      "complexitySource": "https://boardgamegeek.com/boardgame/174430/gloomhaven",
+      "playTimeMin": 60,
+      "playTimeMax": 120,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/174430/gloomhaven"
     },
     {
       "id": "jaws-of-the-lion",
@@ -106,7 +139,10 @@
       "players": "1–4",
       "playerSource": "https://boardgamegeek.com/boardgame/291457/gloomhaven-jaws-of-the-lion",
       "complexity": 3.65,
-      "complexitySource": "https://boardgamegeek.com/boardgame/291457/gloomhaven-jaws-of-the-lion"
+      "complexitySource": "https://boardgamegeek.com/boardgame/291457/gloomhaven-jaws-of-the-lion",
+      "playTimeMin": 30,
+      "playTimeMax": 120,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/291457/gloomhaven-jaws-of-the-lion"
     },
     {
       "id": "palm-island",
@@ -115,7 +151,10 @@
       "players": "1–2",
       "playerSource": "https://boardgamegeek.com/boardgame/239464/palm-island",
       "complexity": 1.75,
-      "complexitySource": "https://boardgamegeek.com/boardgame/239464/palm-island"
+      "complexitySource": "https://boardgamegeek.com/boardgame/239464/palm-island",
+      "playTimeMin": 15,
+      "playTimeMax": 15,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/239464/palm-island"
     },
     {
       "id": "dragons-of-etchinstone",
@@ -124,7 +163,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/367086/dragons-of-etchinstone",
       "complexity": 1.64,
-      "complexitySource": "https://boardgamegeek.com/boardgame/367086/dragons-of-etchinstone"
+      "complexitySource": "https://boardgamegeek.com/boardgame/367086/dragons-of-etchinstone",
+      "playTimeMin": 20,
+      "playTimeMax": 30,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/367086/dragons-of-etchinstone"
     },
     {
       "id": "the-loop",
@@ -133,7 +175,10 @@
       "players": "1–4",
       "playerSource": "https://boardgamegeek.com/boardgame/316412/the-loop",
       "complexity": 2.79,
-      "complexitySource": "https://boardgamegeek.com/boardgame/316412/the-loop"
+      "complexitySource": "https://boardgamegeek.com/boardgame/316412/the-loop",
+      "playTimeMin": 60,
+      "playTimeMax": 60,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/316412/the-loop"
     },
     {
       "id": "lord-of-the-rings-card-game",
@@ -142,7 +187,10 @@
       "players": "1–4",
       "playerSource": "https://boardgamegeek.com/boardgame/77423/the-lord-of-the-rings-the-card-game",
       "complexity": 3.22,
-      "complexitySource": "https://boardgamegeek.com/boardgame/77423/the-lord-of-the-rings-the-card-game"
+      "complexitySource": "https://boardgamegeek.com/boardgame/77423/the-lord-of-the-rings-the-card-game",
+      "playTimeMin": 30,
+      "playTimeMax": 60,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/77423/the-lord-of-the-rings-the-card-game"
     },
     {
       "id": "love-letter",
@@ -151,7 +199,10 @@
       "players": "2–4",
       "playerSource": "https://boardgamegeek.com/boardgame/129622/love-letter",
       "complexity": 1.18,
-      "complexitySource": "https://boardgamegeek.com/boardgame/129622/love-letter"
+      "complexitySource": "https://boardgamegeek.com/boardgame/129622/love-letter",
+      "playTimeMin": 20,
+      "playTimeMax": 20,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/129622/love-letter"
     },
     {
       "id": "mage-knight",
@@ -160,7 +211,10 @@
       "players": "1–4",
       "playerSource": "https://boardgamegeek.com/boardgame/96848/mage-knight-board-game",
       "complexity": 4.38,
-      "complexitySource": "https://boardgamegeek.com/boardgame/96848/mage-knight-board-game"
+      "complexitySource": "https://boardgamegeek.com/boardgame/96848/mage-knight-board-game",
+      "playTimeMin": 60,
+      "playTimeMax": 240,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/96848/mage-knight-board-game"
     },
     {
       "id": "maquis",
@@ -169,7 +223,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/148729/maquis",
       "complexity": 2.21,
-      "complexitySource": "https://boardgamegeek.com/boardgame/148729/maquis"
+      "complexitySource": "https://boardgamegeek.com/boardgame/148729/maquis",
+      "playTimeMin": 30,
+      "playTimeMax": 30,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/148729/maquis"
     },
     {
       "id": "a-nice-cuppa",
@@ -178,7 +235,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/408839/a-nice-cuppa",
       "complexity": 1.46,
-      "complexitySource": "https://boardgamegeek.com/boardgame/408839/a-nice-cuppa"
+      "complexitySource": "https://boardgamegeek.com/boardgame/408839/a-nice-cuppa",
+      "playTimeMin": 15,
+      "playTimeMax": 15,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/408839/a-nice-cuppa"
     },
     {
       "id": "one-for-sorrow",
@@ -187,7 +247,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/441559/one-for-sorrow",
       "complexity": 1.33,
-      "complexitySource": "https://boardgamegeek.com/boardgame/441559/one-for-sorrow"
+      "complexitySource": "https://boardgamegeek.com/boardgame/441559/one-for-sorrow",
+      "playTimeMin": 15,
+      "playTimeMax": 15,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/441559/one-for-sorrow"
     },
     {
       "id": "zombie-in-my-pocket",
@@ -196,7 +259,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/33468/zombie-in-my-pocket",
       "complexity": 1.3,
-      "complexitySource": "https://boardgamegeek.com/boardgame/33468/zombie-in-my-pocket"
+      "complexitySource": "https://boardgamegeek.com/boardgame/33468/zombie-in-my-pocket",
+      "playTimeMin": 5,
+      "playTimeMax": 5,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/33468/zombie-in-my-pocket"
     },
     {
       "id": "radiance",
@@ -205,7 +271,10 @@
       "players": "1–2",
       "playerSource": "https://boardgamegeek.com/boardgame/456213",
       "complexity": 4.24,
-      "complexitySource": "https://boardgamegeek.com/boardgame/456213"
+      "complexitySource": "https://boardgamegeek.com/boardgame/456213",
+      "playTimeMin": 90,
+      "playTimeMax": 150,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/456213"
     },
     {
       "id": "rove",
@@ -214,7 +283,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/342562/rove-results-oriented-versatile-explorer",
       "complexity": 1.97,
-      "complexitySource": "https://boardgamegeek.com/boardgame/342562/rove-results-oriented-versatile-explorer"
+      "complexitySource": "https://boardgamegeek.com/boardgame/342562/rove-results-oriented-versatile-explorer",
+      "playTimeMin": 15,
+      "playTimeMax": 15,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/342562/rove-results-oriented-versatile-explorer"
     },
     {
       "id": "regicide",
@@ -223,7 +295,10 @@
       "players": "1–4",
       "playerSource": "https://boardgamegeek.com/boardgame/307002/regicide",
       "complexity": 1.98,
-      "complexitySource": "https://boardgamegeek.com/boardgame/307002/regicide"
+      "complexitySource": "https://boardgamegeek.com/boardgame/307002/regicide",
+      "playTimeMin": 10,
+      "playTimeMax": 30,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/307002/regicide"
     },
     {
       "id": "sleeping-gods",
@@ -232,7 +307,10 @@
       "players": "1–4",
       "playerSource": "https://boardgamegeek.com/boardgame/255984/sleeping-gods",
       "complexity": 3.25,
-      "complexitySource": "https://boardgamegeek.com/boardgame/255984/sleeping-gods"
+      "complexitySource": "https://boardgamegeek.com/boardgame/255984/sleeping-gods",
+      "playTimeMin": 60,
+      "playTimeMax": 120,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/255984/sleeping-gods"
     },
     {
       "id": "small-fjords",
@@ -241,7 +319,10 @@
       "players": "1–2",
       "playerSource": "https://boardgamegeek.com/boardgame/15511/fjords",
       "complexity": 1.71,
-      "complexitySource": "https://boardgamegeek.com/boardgame/15511/fjords"
+      "complexitySource": "https://boardgamegeek.com/boardgame/15511/fjords",
+      "playTimeMin": 30,
+      "playTimeMax": 30,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/15511/fjords"
     },
     {
       "id": "space-hulk-death-angel",
@@ -250,7 +331,10 @@
       "players": "1–6",
       "playerSource": "https://boardgamegeek.com/boardgame/71721/space-hulk-death-angel-the-card-game",
       "complexity": 2.41,
-      "complexitySource": "https://boardgamegeek.com/boardgame/71721/space-hulk-death-angel-the-card-game"
+      "complexitySource": "https://boardgamegeek.com/boardgame/71721/space-hulk-death-angel-the-card-game",
+      "playTimeMin": 30,
+      "playTimeMax": 60,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/71721/space-hulk-death-angel-the-card-game"
     },
     {
       "id": "spaceshipped",
@@ -259,7 +343,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/283792/spaceshipped",
       "complexity": 1.85,
-      "complexitySource": "https://boardgamegeek.com/boardgame/283792/spaceshipped"
+      "complexitySource": "https://boardgamegeek.com/boardgame/283792/spaceshipped",
+      "playTimeMin": 10,
+      "playTimeMax": 30,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/283792/spaceshipped"
     },
     {
       "id": "sprawlopolis",
@@ -268,7 +355,10 @@
       "players": "1–4",
       "playerSource": "https://boardgamegeek.com/boardgame/251658/sprawlopolis",
       "complexity": 1.79,
-      "complexitySource": "https://boardgamegeek.com/boardgame/251658/sprawlopolis"
+      "complexitySource": "https://boardgamegeek.com/boardgame/251658/sprawlopolis",
+      "playTimeMin": 15,
+      "playTimeMax": 20,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/251658/sprawlopolis"
     },
     {
       "id": "this-war-of-mine",
@@ -277,7 +367,10 @@
       "players": "1–6",
       "playerSource": "https://boardgamegeek.com/boardgame/188920/this-war-of-mine-the-board-game",
       "complexity": 3.34,
-      "complexitySource": "https://boardgamegeek.com/boardgame/188920/this-war-of-mine-the-board-game"
+      "complexitySource": "https://boardgamegeek.com/boardgame/188920/this-war-of-mine-the-board-game",
+      "playTimeMin": 45,
+      "playTimeMax": 120,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/188920/this-war-of-mine-the-board-game"
     },
     {
       "id": "tinderblox",
@@ -286,7 +379,10 @@
       "players": "2–6",
       "playerSource": "https://boardgamegeek.com/boardgame/295192/tinderblox",
       "complexity": 1.02,
-      "complexitySource": "https://boardgamegeek.com/boardgame/295192/tinderblox"
+      "complexitySource": "https://boardgamegeek.com/boardgame/295192/tinderblox",
+      "playTimeMin": 3,
+      "playTimeMax": 15,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/295192/tinderblox"
     },
     {
       "id": "too-many-bones",
@@ -295,7 +391,10 @@
       "players": "1–4",
       "playerSource": "https://boardgamegeek.com/boardgame/192135/too-many-bones",
       "complexity": 3.87,
-      "complexitySource": "https://boardgamegeek.com/boardgame/192135/too-many-bones"
+      "complexitySource": "https://boardgamegeek.com/boardgame/192135/too-many-bones",
+      "playTimeMin": 60,
+      "playTimeMax": 120,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/192135/too-many-bones"
     },
     {
       "id": "warps-edge",
@@ -304,7 +403,10 @@
       "players": "1",
       "playerSource": "https://boardgamegeek.com/boardgame/296237",
       "complexity": 2.38,
-      "complexitySource": "https://boardgamegeek.com/boardgame/296237"
+      "complexitySource": "https://boardgamegeek.com/boardgame/296237",
+      "playTimeMin": 30,
+      "playTimeMax": 45,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/296237"
     },
     {
       "id": "wobbly-life",
@@ -313,7 +415,10 @@
       "players": "1–4",
       "playerSource": "https://boardgamegeek.com/boardgame/474482",
       "complexity": 2,
-      "complexitySource": "https://boardgamegeek.com/boardgame/474482"
+      "complexitySource": "https://boardgamegeek.com/boardgame/474482",
+      "playTimeMin": 30,
+      "playTimeMax": 60,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/474482"
     },
     {
       "id": "hot-streak",
@@ -322,7 +427,10 @@
       "players": "2+",
       "playerSource": "https://boardgamegeek.com/boardgame/446497/hot-streak",
       "complexity": 1.22,
-      "complexitySource": "https://boardgamegeek.com/boardgame/446497/hot-streak"
+      "complexitySource": "https://boardgamegeek.com/boardgame/446497/hot-streak",
+      "playTimeMin": 20,
+      "playTimeMax": 20,
+      "playTimeSource": "https://boardgamegeek.com/boardgame/446497/hot-streak"
     }
   ]
 }

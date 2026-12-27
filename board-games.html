@@ -30,15 +30,60 @@ body{margin:0;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-
 @media(min-width:540px){body{padding-left:22px;padding-right:22px}.shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:10px}.cubby{min-height:230px;padding:14px 10px}.box-art{max-width:145px}.game-name{font-size:13px;min-height:38px}}
 @media(min-width:760px){.shelf{grid-template-columns:repeat(2,minmax(0,1fr));max-width:680px;margin:0 auto}.cubby{min-height:250px}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+
+.filter-panel{max-width:900px;margin:0 auto 12px;padding:12px;border:1px solid #343b49;border-radius:12px;background:linear-gradient(145deg,#1c2230,#151a24);box-shadow:0 8px 20px #0004}
+.filter-heading{display:flex;align-items:center;justify-content:space-between;margin-bottom:10px;font-size:14px;font-weight:750;letter-spacing:.01em}
+.clear-filters{border:1px solid #596273;border-radius:7px;background:#252d3b;color:#e9edf5;padding:7px 12px;font:inherit;font-size:12px;font-weight:650}
+.filter-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:9px}
+.filter-field{display:flex;flex-direction:column;gap:5px;min-width:0;color:#b9c2d1;font-size:11px;font-weight:650}
+.filter-field:last-child{grid-column:1/-1}
+.filter-field select{width:100%;min-height:42px;padding:0 10px;border:1px solid #424b5c;border-radius:8px;background:#252d3b;color:#f4f5f8;font:inherit;font-size:13px;font-weight:550}
+.filter-results{margin:9px 0 0;color:#9da6b8;font-size:11px}
+.cubby[hidden]{display:none}
+@media(min-width:540px){.filter-grid{grid-template-columns:repeat(3,minmax(0,1fr))}.filter-field:last-child{grid-column:auto}}
 </style>
 </head>
 <body>
-<main class="shelf-wrap"><section class="shelf" id="shelf" aria-label="Board game collection"></section></main>
+<main>
+<div class="filter-panel" aria-label="Filter games">
+ <div class="filter-heading"><span>Filter games</span><button type="button" id="clear-filters" class="clear-filters">Clear</button></div>
+ <div class="filter-grid">
+  <label class="filter-field"><span>Players</span><select id="player-filter"><option value="">Any</option><option value="1">1 player</option><option value="2">2 players</option><option value="3">3 players</option><option value="4">4 players</option><option value="5">5+ players</option></select></label>
+  <label class="filter-field"><span>Complexity</span><select id="complexity-filter"><option value="">Any</option><option value="light">Light · under 2</option><option value="medium">Medium · 2–3</option><option value="heavy">Heavy · 3–4</option><option value="very-heavy">Very heavy · 4+</option></select></label>
+  <label class="filter-field"><span>Playing time</span><select id="time-filter"><option value="">Any</option><option value="short">Under 30 min</option><option value="medium">30–60 min</option><option value="long">60–120 min</option><option value="epic">Over 120 min</option></select></label>
+ </div>
+ <p class="filter-results" id="filter-results" aria-live="polite"></p>
+</div><div class="shelf-wrap"><section class="shelf" id="shelf" aria-label="Board game collection"></section></div></main>
 <a class="home" href="index.html" aria-label="Return to app home" title="Home"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9v11h14V9M9 20v-7h6v7"/></svg></a>
 <script>
 fetch("board-games.json").then(r=>{if(!r.ok)throw new Error("Could not load collection");return r.json()}).then(({games})=>{
  const shelf=document.getElementById("shelf");
  function complexityColour(value){const stops=[{v:1,c:[48,166,91]},{v:2,c:[155,183,62]},{v:3,c:[218,174,48]},{v:4,c:[211,59,54]},{v:5,c:[18,18,20]}];const x=Math.max(1,Math.min(5,value));let i=Math.min(3,Math.floor(x)-1);const a=stops[i],b=stops[i+1],t=(x-a.v)/(b.v-a.v);const c=a.c.map((n,j)=>Math.round(n+(b.c[j]-n)*t));return "rgb("+c.join(",")+")"}
+ const playerFilter=document.getElementById("player-filter");
+ const complexityFilter=document.getElementById("complexity-filter");
+ const timeFilter=document.getElementById("time-filter");
+ const results=document.getElementById("filter-results");
+ const cards=[];
+ function matches(game){
+  const p=playerFilter.value;
+  if(p){const range=game.players.replace(/\s/g,"").replace("–","-");const parts=range.split("-");const min=parseInt(parts[0],10);const max=parts.length>1?parseInt(parts[1],10):(range.endsWith("+")?Infinity:min);const wanted=Number(p);if(!(wanted>=min&&wanted<=max))return false;}
+  const c=complexityFilter.value;
+  if(c&&Number.isFinite(game.complexity)){
+   if(c==="light"&&game.complexity>=2)return false;
+   if(c==="medium"&&(game.complexity<2||game.complexity>=3))return false;
+   if(c==="heavy"&&(game.complexity<3||game.complexity>=4))return false;
+   if(c==="very-heavy"&&game.complexity<4)return false;
+  }
+  const t=timeFilter.value;
+  if(t&&Number.isFinite(game.playTimeMin)&&Number.isFinite(game.playTimeMax)){
+   const bands={short:[0,30],medium:[30,60],long:[60,120],epic:[120,Infinity]};
+   const [lo,hi]=bands[t];if(game.playTimeMax<lo||game.playTimeMin>hi)return false;
+  }
+  return true;
+ }
+ function applyFilters(){let count=0;cards.forEach(({game,cubby})=>{const visible=matches(game);cubby.hidden=!visible;if(visible)count++;});results.textContent=count+" of "+games.length+" games";}
+ [playerFilter,complexityFilter,timeFilter].forEach(control=>control.addEventListener("change",applyFilters));
+ document.getElementById("clear-filters").addEventListener("click",()=>{playerFilter.value="";complexityFilter.value="";timeFilter.value="";applyFilters();});
  games.forEach(game=>{
   const cubby=document.createElement("article");cubby.className="cubby";
   const art=document.createElement("div");art.className="box-art";
@@ -46,8 +91,9 @@ fetch("board-games.json").then(r=>{if(!r.ok)throw new Error("Could not load coll
   if(game.players){const players=document.createElement("span");players.className="player-count";players.textContent=game.players+" 👤";players.title=game.players+" players";players.setAttribute("aria-label",game.players+" players");art.append(players)}
   if(Number.isFinite(game.complexity)){const badge=document.createElement("span");badge.className="complexity-count";badge.textContent=game.complexity.toFixed(2);badge.title="BGG complexity: "+game.complexity.toFixed(2)+" / 5";badge.setAttribute("aria-label","BGG complexity "+game.complexity.toFixed(2)+" out of 5");badge.style.backgroundColor=complexityColour(game.complexity);art.append(badge)}
   if(game.expansions>0){const badge=document.createElement("span");badge.className="expansion-count";badge.textContent=game.expansions+" Exp";badge.setAttribute("aria-label",game.expansions+" expansions");badge.title=game.expansions+" expansions";art.append(badge)}
-  cubby.append(art);shelf.append(cubby);
+  cubby.append(art);shelf.append(cubby);cards.push({game,cubby});
  });
+ applyFilters();
 }).catch(error=>{console.error("Could not load board game collection:",error);});
 </script>
 </body>
