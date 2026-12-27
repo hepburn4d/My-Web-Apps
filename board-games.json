@@ -1,9 +1,14 @@
 {
   "games": [
     {
+      "id": "arkham-horror",
+      "name": "Arkham Horror",
+      "expansions": 1
+    },
+    {
       "id": "arkham-horror-card-game",
       "name": "Arkham Horror: The Card Game",
-      "expansions": 3
+      "expansions": 2
     },
     {
       "id": "behold-rome",
