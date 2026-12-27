@@ -1,14 +1,9 @@
 {
   "games": [
     {
-      "id": "arkham-horror",
-      "name": "Arkham Horror",
-      "expansions": 1
-    },
-    {
       "id": "arkham-horror-card-game",
       "name": "Arkham Horror: The Card Game",
-      "expansions": 2,
+      "expansions": 3,
       "players": "1–2",
       "playerSource": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game"
     },
@@ -32,13 +27,6 @@
       "playerSource": "https://boardgamegeek.com/boardgame/382035/cursed"
     },
     {
-      "id": "dragons-of-etchinstone",
-      "name": "Dragons of Etchinstone",
-      "expansions": 2,
-      "players": "1",
-      "playerSource": "https://boardgamegeek.com/boardgame/367086/dragons-of-etchinstone"
-    },
-    {
       "id": "dustrunner",
       "name": "Dustrunner",
       "expansions": 0,
@@ -48,7 +36,7 @@
     {
       "id": "fallout-lockdown",
       "name": "Fallout Lockdown",
-      "expansions": 0
+      "expansions": 4
     },
     {
       "id": "fellowship-of-the-ring",
@@ -91,13 +79,6 @@
       "playerSource": "https://boardgamegeek.com/boardgame/291457/gloomhaven-jaws-of-the-lion"
     },
     {
-      "id": "last-lighthouse",
-      "name": "The Last Lighthouse",
-      "expansions": 4,
-      "players": "1",
-      "playerSource": "https://boardgamegeek.com/boardgame/378117/the-last-lighthouse"
-    },
-    {
       "id": "legend-of-zelda-palm-of-time",
       "name": "The Legend of Zelda Palm of Time",
       "expansions": 0
@@ -105,7 +86,9 @@
     {
       "id": "legends-of-kanto",
       "name": "Legends of Kanto",
-      "expansions": 0
+      "expansions": 2,
+      "players": "1",
+      "playerSource": "https://ludopedia.com.br/jogo/legends-of-kanto-the-elite-4-dragon-s-of-etchinstone-retheme"
     },
     {
       "id": "the-loop",
@@ -202,7 +185,9 @@
     {
       "id": "stalker-artefacts",
       "name": "S.T.A.L.K.E.R Artefacts of the Zone",
-      "expansions": 0
+      "expansions": 3,
+      "players": "1–4",
+      "playerSource": "https://boardgamecompanions.com/collections/stalkes-the-board-game"
     },
     {
       "id": "stardewopolis",
