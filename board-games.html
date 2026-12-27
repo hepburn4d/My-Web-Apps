@@ -24,7 +24,7 @@ body{margin:0;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-
 .player-count{position:absolute;left:-8px;top:-9px;z-index:2;min-width:31px;height:27px;padding:0 6px;display:grid;place-items:center;border:2px solid #c7d5e4;border-radius:20px;background:#314c65;color:#fff;font-size:11px;font-weight:800;box-shadow:0 2px 7px #0009;white-space:nowrap}
 .complexity-count{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);z-index:2;min-width:42px;height:23px;padding:0 7px;display:grid;place-items:center;border:1px solid #ffffffaa;border-radius:4px;color:#fff;font-size:11px;font-weight:800;text-shadow:0 1px 2px #0009;box-shadow:0 2px 6px #0008;white-space:nowrap}
 \n.game-name{width:100%;min-height:34px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:600;line-height:1.22;color:#e8e0d7;overflow-wrap:anywhere}
-.home{position:fixed;right:18px;bottom:max(18px,env(safe-area-inset-bottom));z-index:5;width:54px;height:54px;display:grid;place-items:center;border:1px solid #ffffff35;border-radius:50%;background:linear-gradient(145deg,#343e55,#1b2334);color:#fff;text-decoration:none;box-shadow:0 7px 22px #0009;backdrop-filter:blur(12px);-webkit-tap-highlight-color:transparent}
+.home{position:fixed;right:18px;bottom:max(18px,env(safe-area-inset-bottom));z-index:5;width:54px;height:54px;display:grid;place-items:center;border:1px solid #ffffff35;border-radius:13px;background:linear-gradient(145deg,#343e55,#1b2334);color:#fff;text-decoration:none;box-shadow:0 7px 22px #0009;backdrop-filter:blur(12px);-webkit-tap-highlight-color:transparent}
 .home svg{width:23px;height:23px}
 .home:active{transform:scale(.94)}
 @media(min-width:540px){body{padding-left:22px;padding-right:22px}.shelf{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;padding:10px}.cubby{min-height:230px;padding:14px 10px}.box-art{max-width:145px}.game-name{font-size:13px;min-height:38px}}
@@ -69,6 +69,7 @@ body{margin:0;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-
 <script>
 fetch("board-games.json").then(r=>{if(!r.ok)throw new Error("Could not load collection");return r.json()}).then(({games})=>{
  const shelf=document.getElementById("shelf");
+ games.sort((a,b)=>a.name.localeCompare(b.name,undefined,{sensitivity:"base",numeric:true}));
  function complexityColour(value){const stops=[{v:1,c:[48,166,91]},{v:2,c:[155,183,62]},{v:3,c:[218,174,48]},{v:4,c:[211,59,54]},{v:5,c:[18,18,20]}];const x=Math.max(1,Math.min(5,value));let i=Math.min(3,Math.floor(x)-1);const a=stops[i],b=stops[i+1],t=(x-a.v)/(b.v-a.v);const c=a.c.map((n,j)=>Math.round(n+(b.c[j]-n)*t));return "rgb("+c.join(",")+")"}
  const playerFilter=document.getElementById("player-filter");
  const complexityFilter=document.getElementById("complexity-filter");
