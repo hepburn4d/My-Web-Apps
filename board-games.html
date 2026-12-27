@@ -20,9 +20,9 @@ body{margin:0;min-height:100vh;min-height:100dvh;padding:max(14px,env(safe-area-
 .cubby:nth-child(5n+3) .box-art{background:linear-gradient(145deg,#536e66,#263d3a 70%,#172a28)}
 .cubby:nth-child(5n+4) .box-art{background:linear-gradient(145deg,#765b7d,#3c2b49 70%,#251c30)}
 .cubby:nth-child(5n) .box-art{background:linear-gradient(145deg,#8a624d,#503024 70%,#2e1b18)}
-.expansion-count{position:absolute;top:-9px;right:-9px;z-index:2;min-width:27px;height:27px;padding:0 7px;display:grid;place-items:center;border:2px solid #f5d7a7;border-radius:20px;background:#bd6a35;color:white;font-size:12px;font-weight:800;box-shadow:0 2px 7px #0009}
+.expansion-count{position:absolute;top:-9px;right:-9px;z-index:2;min-width:27px;height:27px;padding:0 7px;display:grid;place-items:center;border:2px solid #f5d7a7;border-radius:20px;background:#34383f;color:white;font-size:12px;font-weight:800;box-shadow:0 2px 7px #0009}
 .player-count{position:absolute;left:-8px;top:-9px;z-index:2;min-width:31px;height:27px;padding:0 6px;display:grid;place-items:center;border:2px solid #c7d5e4;border-radius:20px;background:#314c65;color:#fff;font-size:11px;font-weight:800;box-shadow:0 2px 7px #0009;white-space:nowrap}
-.complexity-count{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);z-index:2;min-width:42px;height:23px;padding:0 7px;display:grid;place-items:center;border:1px solid #ffffffaa;border-radius:14px;color:#fff;font-size:11px;font-weight:800;text-shadow:0 1px 2px #0009;box-shadow:0 2px 6px #0008;white-space:nowrap}
+.complexity-count{position:absolute;bottom:7px;left:50%;transform:translateX(-50%);z-index:2;min-width:42px;height:23px;padding:0 7px;display:grid;place-items:center;border:1px solid #ffffffaa;border-radius:4px;color:#fff;font-size:11px;font-weight:800;text-shadow:0 1px 2px #0009;box-shadow:0 2px 6px #0008;white-space:nowrap}
 \n.game-name{width:100%;min-height:34px;display:flex;align-items:center;justify-content:center;text-align:center;font-size:11px;font-weight:600;line-height:1.22;color:#e8e0d7;overflow-wrap:anywhere}
 .home{position:fixed;right:18px;bottom:max(18px,env(safe-area-inset-bottom));z-index:5;width:54px;height:54px;display:grid;place-items:center;border:1px solid #ffffff35;border-radius:50%;background:linear-gradient(145deg,#343e55,#1b2334);color:#fff;text-decoration:none;box-shadow:0 7px 22px #0009;backdrop-filter:blur(12px);-webkit-tap-highlight-color:transparent}
 .home svg{width:23px;height:23px}
@@ -43,7 +43,7 @@ fetch("board-games.json").then(r=>{if(!r.ok)throw new Error("Could not load coll
   const cubby=document.createElement("article");cubby.className="cubby";
   const art=document.createElement("div");art.className="box-art";
   const title=document.createElement("span");title.className="box-title";title.textContent=game.name;art.append(title);
-  if(game.players){const players=document.createElement("span");players.className="player-count";players.textContent=game.players+" ♟";players.title=game.players+" players";players.setAttribute("aria-label",game.players+" players");art.append(players)}
+  if(game.players){const players=document.createElement("span");players.className="player-count";players.textContent=game.players+" 👤";players.title=game.players+" players";players.setAttribute("aria-label",game.players+" players");art.append(players)}
   if(Number.isFinite(game.complexity)){const badge=document.createElement("span");badge.className="complexity-count";badge.textContent=game.complexity.toFixed(2);badge.title="BGG complexity: "+game.complexity.toFixed(2)+" / 5";badge.setAttribute("aria-label","BGG complexity "+game.complexity.toFixed(2)+" out of 5");badge.style.backgroundColor=complexityColour(game.complexity);art.append(badge)}
   if(game.expansions>0){const badge=document.createElement("span");badge.className="expansion-count";badge.textContent=game.expansions+" Exp";badge.setAttribute("aria-label",game.expansions+" expansions");badge.title=game.expansions+" expansions";art.append(badge)}
   cubby.append(art);shelf.append(cubby);
