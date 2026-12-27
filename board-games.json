@@ -10,7 +10,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game",
       "playTimeMin": 60,
       "playTimeMax": 120,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/205637/arkham-horror-the-card-game",
+      "image": "https://blackpowdergamestore.com/cdn/shop/files/ahc60-0_800x.jpg?v=1693725444"
     },
     {
       "id": "behold-rome",
@@ -22,7 +23,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/431053/behold-rome",
       "playTimeMin": 60,
       "playTimeMax": 60,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/431053/behold-rome"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/431053/behold-rome",
+      "image": "https://s3.amazonaws.com/gameimages.thegamecrafter.com/4781ACD8-D0BE-11EE-8052-233818D83726/255E7392-9248-11EF-B652-D91A528053A4/20240430_073501.jpg"
     },
     {
       "id": "bookshelf",
@@ -34,7 +36,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/458571/bookshelf",
       "playTimeMin": 15,
       "playTimeMax": 20,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/458571/bookshelf"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/458571/bookshelf",
+      "image": "https://cdn11.bigcommerce.com/s-ua4dd/images/stencil/original/products/337605/481769/Gamenerdzimage9999-112__78428.1766183980.png"
     },
     {
       "id": "cursed",
@@ -82,7 +85,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/429293",
       "playTimeMin": 20,
       "playTimeMax": 20,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/429293"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/429293",
+      "image": "https://static.wixstatic.com/media/9dcd7c_1b0ad129989b4c9a995a2e2e7a6d1f9f~mv2.png/v1/fill/w_1024%2Ch_1024%2Cal_c%2Cq_90%2Cenc_avif%2Cquality_auto/9dcd7c_1b0ad129989b4c9a995a2e2e7a6d1f9f~mv2.png"
     },
     {
       "id": "for-northwood",
@@ -94,7 +98,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/334661/for-northwood",
       "playTimeMin": 15,
       "playTimeMax": 30,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/334590/for-northwood-a-solo-trick-taking-game"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/334590/for-northwood-a-solo-trick-taking-game",
+      "image": "https://www.miniaturemarket.com/media/c7/7c/d1/1752232518/gmg040_1.jpg?ts=1752232518"
     },
     {
       "id": "galdors-grip",
@@ -118,7 +123,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/334011/a-gentle-rain",
       "playTimeMin": 15,
       "playTimeMax": 15,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/334011/a-gentle-rain"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/334011/a-gentle-rain",
+      "image": "https://totalcards.net/cdn/shop/files/agentlerain1.jpg?v=1711361619"
     },
     {
       "id": "gloomhaven",
@@ -130,7 +136,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/174430/gloomhaven",
       "playTimeMin": 60,
       "playTimeMax": 120,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/174430/gloomhaven"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/174430/gloomhaven",
+      "image": "https://shopverse.com/cdn/shop/products/gloomhaven_board_game_box_cover_shopville_canada_usa.jpg?v=1569032120"
     },
     {
       "id": "jaws-of-the-lion",
@@ -142,7 +149,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/291457/gloomhaven-jaws-of-the-lion",
       "playTimeMin": 30,
       "playTimeMax": 120,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/291457/gloomhaven-jaws-of-the-lion"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/291457/gloomhaven-jaws-of-the-lion",
+      "image": "https://static.lelekan.ua/image/cache/catalog/igri/gloomhaven-jaws-of-the-lion/01_jaws_of_the_lion-800x800.png"
     },
     {
       "id": "palm-island",
@@ -154,7 +162,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/239464/palm-island",
       "playTimeMin": 15,
       "playTimeMax": 15,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/239464/palm-island"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/239464/palm-island",
+      "image": "https://shop.spielkiste.ch/shop/open_graph_image.php?id=8413"
     },
     {
       "id": "dragons-of-etchinstone",
@@ -166,7 +175,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/367086/dragons-of-etchinstone",
       "playTimeMin": 20,
       "playTimeMax": 30,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/367086/dragons-of-etchinstone"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/367086/dragons-of-etchinstone",
+      "image": "https://chiptheorygames.com/cdn/shop/files/doe_preorder.webp?v=1755797851"
     },
     {
       "id": "the-loop",
@@ -178,7 +188,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/316412/the-loop",
       "playTimeMin": 60,
       "playTimeMax": 60,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/316412/the-loop"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/316412/the-loop",
+      "image": "https://travellingman.com/cdn/shop/products/PAN202110_1_grande.jpg?v=1635938039"
     },
     {
       "id": "lord-of-the-rings-card-game",
@@ -226,7 +237,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/148729/maquis",
       "playTimeMin": 30,
       "playTimeMax": 30,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/148729/maquis"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/148729/maquis",
+      "image": "https://vortakgames.com/cdn/shop/products/Maquis.jpg?v=1657846542&width=1946"
     },
     {
       "id": "a-nice-cuppa",
@@ -238,7 +250,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/408839/a-nice-cuppa",
       "playTimeMin": 15,
       "playTimeMax": 15,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/408839/a-nice-cuppa"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/408839/a-nice-cuppa",
+      "image": "https://buttonshygames.com/cdn/shop/files/A_Nice_Cuppa_-_Promo_3d_Box.png?v=1777459991"
     },
     {
       "id": "one-for-sorrow",
@@ -262,7 +275,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/33468/zombie-in-my-pocket",
       "playTimeMin": 5,
       "playTimeMax": 5,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/33468/zombie-in-my-pocket"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/33468/zombie-in-my-pocket",
+      "image": "https://cdn.shopify.com/s/files/1/0758/4396/1150/files/cgf006.webp?v=1705812195"
     },
     {
       "id": "radiance",
@@ -298,7 +312,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/307002/regicide",
       "playTimeMin": 10,
       "playTimeMax": 30,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/307002/regicide"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/307002/regicide",
+      "image": "https://i.ebayimg.com/images/g/EtEAAOSwNDdl0O64/s-l1600.jpg"
     },
     {
       "id": "sleeping-gods",
@@ -310,7 +325,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/255984/sleeping-gods",
       "playTimeMin": 60,
       "playTimeMax": 120,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/255984/sleeping-gods"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/255984/sleeping-gods",
+      "image": "https://despelletjesvrienden.nl/cdn/shop/collections/bordspellen-sleeping-gods.jpg?v=1718617131&width=640"
     },
     {
       "id": "small-fjords",
@@ -322,7 +338,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/15511/fjords",
       "playTimeMin": 30,
       "playTimeMax": 30,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/15511/fjords"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/15511/fjords",
+      "image": "https://frogames.it/cdn/shop/files/SmallFjords.webp?v=1753503166"
     },
     {
       "id": "space-hulk-death-angel",
@@ -334,7 +351,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/71721/space-hulk-death-angel-the-card-game",
       "playTimeMin": 30,
       "playTimeMax": 60,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/71721/space-hulk-death-angel-the-card-game"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/71721/space-hulk-death-angel-the-card-game",
+      "image": "https://image-bodoge.cdn-hoobby.net/small_light%28dw%3Dauto%2Cdh%3D207%2Ccw%3D276%2Cch%3D207%2Cda%3Dl%2Cds%3Ds%2Cq%3D50%2Ccc%3DFFFFFF%29/picture_c8d9f0fc-e1f7-4cf6-ad6c-ceddcbe19c35.jpg"
     },
     {
       "id": "spaceshipped",
@@ -346,7 +364,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/283792/spaceshipped",
       "playTimeMin": 10,
       "playTimeMax": 30,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/283792/spaceshipped"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/283792/spaceshipped",
+      "image": "https://www.bigw.com.au/medias/sys_master/images/images/hd0/h04/149702524108830.jpg"
     },
     {
       "id": "sprawlopolis",
@@ -358,7 +377,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/251658/sprawlopolis",
       "playTimeMin": 15,
       "playTimeMax": 20,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/251658/sprawlopolis"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/251658/sprawlopolis",
+      "image": "https://www.bigw.com.au/medias/sys_master/images/images/hd5/hf0/101839545532446.jpg"
     },
     {
       "id": "this-war-of-mine",
@@ -370,7 +390,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/188920/this-war-of-mine-the-board-game",
       "playTimeMin": 45,
       "playTimeMax": 120,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/188920/this-war-of-mine-the-board-game"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/188920/this-war-of-mine-the-board-game",
+      "image": "https://tabletopmerchant.com/cdn/shop/products/ThisWarofMine01.jpg?v=1604184783"
     },
     {
       "id": "tinderblox",
@@ -382,7 +403,8 @@
       "complexitySource": "https://boardgamegeek.com/boardgame/295192/tinderblox",
       "playTimeMin": 3,
       "playTimeMax": 15,
-      "playTimeSource": "https://boardgamegeek.com/boardgame/295192/tinderblox"
+      "playTimeSource": "https://boardgamegeek.com/boardgame/295192/tinderblox",
+      "image": "https://www.supergamers.com.au/cdn/shop/files/VR_5060756410046_1_66c76b72-b389-4a17-8dcf-fe81b34a0623.png?v=1771991653"
     },
     {
       "id": "too-many-bones",
