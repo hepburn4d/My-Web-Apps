@@ -76,7 +76,7 @@
       "playTimeMin": 20,
       "playTimeMax": 20,
       "playTimeSource": "https://boardgamegeek.com/boardgame/378117/the-last-lighthouse",
-      "image": "https://buttonshygames.com/cdn/shop/files/TheLastLighthouse-Promo3dBox_266db339-9cf7-4399-ad39-80922f1eb4b5.png?v=1777458562"
+      "image": "assets/icons/Fallout.png"
     },
     {
       "id": "fellowship-of-the-ring",
@@ -102,7 +102,7 @@
       "playTimeMin": 15,
       "playTimeMax": 30,
       "playTimeSource": "https://boardgamegeek.com/boardgame/334590/for-northwood-a-solo-trick-taking-game",
-      "image": "https://www.miniaturemarket.com/media/c7/7c/d1/1752232518/gmg040_1.jpg?ts=1752232518"
+      "image": "assets/icons/For konoha.png"
     },
     {
       "id": "galdors-grip",
@@ -167,7 +167,7 @@
       "playTimeMin": 15,
       "playTimeMax": 15,
       "playTimeSource": "https://boardgamegeek.com/boardgame/239464/palm-island",
-      "image": "https://shop.spielkiste.ch/shop/open_graph_image.php?id=8413"
+      "image": "assets/icons/Palm of time .png"
     },
     {
       "id": "dragons-of-etchinstone",
@@ -180,7 +180,7 @@
       "playTimeMin": 20,
       "playTimeMax": 30,
       "playTimeSource": "https://boardgamegeek.com/boardgame/367086/dragons-of-etchinstone",
-      "image": "https://chiptheorygames.com/cdn/shop/files/doe_preorder.webp?v=1755797851"
+      "image": "assets/icons/Legends of kanto .png"
     },
     {
       "id": "the-loop",
@@ -245,7 +245,7 @@
       "playTimeMin": 30,
       "playTimeMax": 30,
       "playTimeSource": "https://boardgamegeek.com/boardgame/148729/maquis",
-      "image": "https://vortakgames.com/cdn/shop/products/Maquis.jpg?v=1657846542&width=1946"
+      "image": "assets/icons/Metal gear.png"
     },
     {
       "id": "a-nice-cuppa",
@@ -284,7 +284,7 @@
       "playTimeMin": 5,
       "playTimeMax": 5,
       "playTimeSource": "https://boardgamegeek.com/boardgame/33468/zombie-in-my-pocket",
-      "image": "https://cdn.shopify.com/s/files/1/0758/4396/1150/files/cgf006.webp?v=1705812195"
+      "image": "assets/icons/Pokemon in my pocket .png"
     },
     {
       "id": "radiance",
@@ -323,7 +323,7 @@
       "playTimeMin": 10,
       "playTimeMax": 30,
       "playTimeSource": "https://boardgamegeek.com/boardgame/307002/regicide",
-      "image": "https://i.ebayimg.com/images/g/EtEAAOSwNDdl0O64/s-l1600.jpg"
+      "image": "assets/icons/Regicide.png"
     },
     {
       "id": "sleeping-gods",
@@ -375,7 +375,7 @@
       "playTimeMin": 10,
       "playTimeMax": 30,
       "playTimeSource": "https://boardgamegeek.com/boardgame/283792/spaceshipped",
-      "image": "https://www.bigw.com.au/medias/sys_master/images/images/hd0/h04/149702524108830.jpg"
+      "image": "assets/icons/Stalker.png"
     },
     {
       "id": "sprawlopolis",
@@ -388,7 +388,7 @@
       "playTimeMin": 15,
       "playTimeMax": 20,
       "playTimeSource": "https://boardgamegeek.com/boardgame/251658/sprawlopolis",
-      "image": "https://www.bigw.com.au/medias/sys_master/images/images/hd5/hf0/101839545532446.jpg"
+      "image": "assets/icons/Stardew.png"
     },
     {
       "id": "this-war-of-mine",
